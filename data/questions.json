@@ -1,0 +1,1337 @@
+[
+  {
+    "question_id": "Q1",
+    "question": "According to the signed acceptance report, what reference temperature was recorded for the Lumen-4 chamber during its steady-state acceptance run?",
+    "ground_truth": "18.6 °C",
+    "acceptable_answers": [
+      "18.6 °C",
+      "18.6 C",
+      "18.6 degrees Celsius"
+    ],
+    "relevant_document_id": "LUMEN4_FINAL_ACCEPTANCE",
+    "relevant_evidence": "The signed acceptance report for Lumen-4 identifies the steady-state reference probe reading as 18.6 °C.",
+    "documents": [
+      {
+        "id": "Q1_DIST_01",
+        "text": "A commissioning entry for Lumen-4 chamber recorded 18.2 °C while technicians examined the controller setpoint during warm-up. The note was retained to explain the development history; it was not promoted to the signed result because the probe had not reached equilibrium."
+      },
+      {
+        "id": "Q1_DIST_02",
+        "text": "Reviewers examining Lumen-4 chamber cited 18.4 °C from the the preliminary verification series. That reading belongs to the secondary probe beside the return vent, and the audit trail marks it as provisional because that channel was not the designated reference."
+      },
+      {
+        "id": "Q1_DIST_03",
+        "text": "In the technical appendix, the team logged 18.8 °C for Lumen-4 chamber during an empty-chamber stabilization interval. The entry describes a comparison condition rather than the approved measure; the run preceded final calibration."
+      },
+      {
+        "id": "Q1_DIST_04",
+        "text": "The archived worksheet for Lumen-4 chamber lists 19.0 °C after the first run after a door-open event. Although it was checked during the maintenance inspection, the record cannot establish the requested final figure because the value was a controller command, not a measured reading."
+      },
+      {
+        "id": "Q1_DIST_05",
+        "text": "A separate analysis of Lumen-4 chamber includes 17.9 °C for the maintenance probe before recalibration. It was generated during the engineering comparison and kept for traceability, but the interval was excluded by the acceptance protocol."
+      },
+      {
+        "id": "Q1_DIST_06",
+        "text": "The the commissioning sequence notes preserve 18.1 °C for Lumen-4 chamber under the air temperature in the test room. This observation helps explain the test sequence, although the sensor was outside the chamber."
+      },
+      {
+        "id": "Q1_DIST_07",
+        "text": "An engineering memo associates 19.2 °C with Lumen-4 chamber while documenting the upper shelf sensor rather than the reference probe. The memo was not the controlling release record because the sample was taken during a transient."
+      },
+      {
+        "id": "Q1_DIST_08",
+        "text": "A commissioning entry for Lumen-4 chamber recorded 20.0 °C while technicians examined a short cooling-cycle excursion. The note was retained to explain the development history; it was not promoted to the signed result because the worksheet was superseded after recalibration."
+      },
+      {
+        "id": "Q1_DIST_09",
+        "text": "Reviewers examining Lumen-4 chamber cited 21.1 °C from the the environmental qualification series. That reading belongs to the chamber wall sensor during loading, and the audit trail marks it as provisional because the reading came from a different probe."
+      },
+      {
+        "id": "Q1_DIST_10",
+        "text": "In the technical appendix, the team logged 17.5 °C for Lumen-4 chamber during the pre-acceptance thermal soak. The entry describes a comparison condition rather than the approved measure; the test used a nonstandard loading condition."
+      },
+      {
+        "id": "Q1_DIST_11",
+        "text": "The archived worksheet for Lumen-4 chamber lists 19.4 °C after the spare probe used for cross-checking. Although it was checked during the first repeatability run, the record cannot establish the requested final figure because the observation was retained only for diagnostics."
+      },
+      {
+        "id": "Q1_DIST_12",
+        "text": "A separate analysis of Lumen-4 chamber includes 18.9 °C for the second interval before equilibrium. It was generated during the supplier review and kept for traceability, but the measurement was not countersigned."
+      },
+      {
+        "id": "Q1_DIST_13",
+        "text": "The the pre-release audit notes preserve 20.4 °C for Lumen-4 chamber under the return-air channel under partial load. This observation helps explain the test sequence, although the run did not meet the stability criterion."
+      },
+      {
+        "id": "Q1_DIST_14",
+        "text": "An engineering memo associates 16.8 °C with Lumen-4 chamber while documenting a cold-start observation. The memo was not the controlling release record because the value was recorded before correction."
+      },
+      {
+        "id": "Q1_DIST_15",
+        "text": "A commissioning entry for Lumen-4 chamber recorded 21.3 °C while technicians examined the environmental logger outside the chamber. The note was retained to explain the development history; it was not promoted to the signed result because the entry belonged to a maintenance check."
+      },
+      {
+        "id": "Q1_DIST_16",
+        "text": "Reviewers examining Lumen-4 chamber cited 19.7 °C from the the nonconformance investigation series. That reading belongs to the provisional calibration worksheet, and the audit trail marks it as provisional because the evidence applied to a separate channel."
+      },
+      {
+        "id": "Q1_DIST_17",
+        "text": "In the technical appendix, the team logged 18.3 °C for Lumen-4 chamber during the sensor reading before offset correction. The entry describes a comparison condition rather than the approved measure; the reading was not part of the accepted interval."
+      },
+      {
+        "id": "Q1_DIST_18",
+        "text": "The archived worksheet for Lumen-4 chamber lists 17.8 °C after the door-recovery sequence. Although it was checked during the equipment handover, the record cannot establish the requested final figure because the report classified it as an intermediate result."
+      },
+      {
+        "id": "Q1_DIST_19",
+        "text": "A separate analysis of Lumen-4 chamber includes 20.2 °C for the controller display at the beginning of a cycle. It was generated during the field rehearsal and kept for traceability, but the sensor offset was still under review."
+      },
+      {
+        "id": "Q1_DIST_20",
+        "text": "The the calibration exercise notes preserve 18.7 °C for Lumen-4 chamber under the lower shelf probe during a separate run. This observation helps explain the test sequence, although the value described ambient conditions."
+      },
+      {
+        "id": "Q1_DIST_21",
+        "text": "An engineering memo associates 19.1 °C with Lumen-4 chamber while documenting the maximum transient during ramp-up. The memo was not the controlling release record because the test had been aborted before stabilization."
+      },
+      {
+        "id": "Q1_DIST_22",
+        "text": "A commissioning entry for Lumen-4 chamber recorded 16.5 °C while technicians examined the uncorrected reference-channel estimate. The note was retained to explain the development history; it was not promoted to the signed result because the number was rounded for a dashboard."
+      },
+      {
+        "id": "Q1_DIST_23",
+        "text": "Reviewers examining Lumen-4 chamber cited 22.0 °C from the the reference comparison series. That reading belongs to the chamber reading after a maintenance pause, and the audit trail marks it as provisional because the trial used a different chamber configuration."
+      },
+      {
+        "id": "Q1_DIST_24",
+        "text": "In the technical appendix, the team logged 17.2 °C for Lumen-4 chamber during the ambient sensor near the equipment rack. The entry describes a comparison condition rather than the approved measure; the log was marked provisional."
+      },
+      {
+        "id": "Q1_DIST_25",
+        "text": "The archived worksheet for Lumen-4 chamber lists 20.8 °C after the first repeatability run. Although it was checked during the validation workshop, the record cannot establish the requested final figure because the interval fell outside the specified window."
+      },
+      {
+        "id": "Q1_DIST_26",
+        "text": "A separate analysis of Lumen-4 chamber includes 18.0 °C for the fan-outlet probe during airflow balancing. It was generated during the routine service check and kept for traceability, but the probe was being compared rather than certified."
+      },
+      {
+        "id": "Q1_DIST_27",
+        "text": "The the archive reconstruction notes preserve 19.5 °C for Lumen-4 chamber under the reference probe in an earlier configuration. This observation helps explain the test sequence, although the result belonged to a previous revision."
+      },
+      {
+        "id": "Q1_DIST_28",
+        "text": "An engineering memo associates 21.6 °C with Lumen-4 chamber while documenting the overnight drift check. The memo was not the controlling release record because the record was a troubleshooting note."
+      },
+      {
+        "id": "Q1_DIST_29",
+        "text": "A commissioning entry for Lumen-4 chamber recorded 17.7 °C while technicians examined a non-steady-state interval. The note was retained to explain the development history; it was not promoted to the signed result because the condition did not match the acceptance setup."
+      },
+      {
+        "id": "LUMEN4_FINAL_ACCEPTANCE",
+        "text": "The signed acceptance report for Lumen-4 identifies the steady-state reference probe reading as 18.6 °C. The chamber controller had been set to 19.0 °C, but the report distinguishes the commanded setpoint from the calibrated reference measurement. After the third stable interval, the reviewer countersigned 18.6 °C as the accepted reference value; startup and door-recovery readings were excluded."
+      }
+    ]
+  },
+  {
+    "question_id": "Q2",
+    "question": "What maximum continuous discharge rate was approved for battery module Oriole-2 in its final certification record?",
+    "ground_truth": "72 kW",
+    "acceptable_answers": [
+      "72 kW",
+      "72 kilowatts"
+    ],
+    "relevant_document_id": "ORIOLE2_FINAL_CERTIFICATION",
+    "relevant_evidence": "The final certification record approves 72 kW as the maximum continuous discharge rate for Oriole-2.",
+    "documents": [
+      {
+        "id": "Q2_DIST_01",
+        "text": "A commissioning entry for Oriole-2 battery module recorded 68 kW while technicians examined the first prototype under forced cooling. The note was retained to explain the development history; it was not promoted to the signed result because the run was not thermally stabilized."
+      },
+      {
+        "id": "Q2_DIST_02",
+        "text": "Reviewers examining Oriole-2 battery module cited 70 kW from the the preliminary verification series. That reading belongs to a short pulse before thermal soak, and the audit trail marks it as provisional because the rating applied only to a brief pulse."
+      },
+      {
+        "id": "Q2_DIST_03",
+        "text": "In the technical appendix, the team logged 74 kW for Oriole-2 battery module during the parallel module used for comparison. The entry describes a comparison condition rather than the approved measure; the sample was a different revision."
+      },
+      {
+        "id": "Q2_DIST_04",
+        "text": "The archived worksheet for Oriole-2 battery module lists 76 kW after the charging-side power channel. Although it was checked during the maintenance inspection, the record cannot establish the requested final figure because the quantity described charging rather than discharging."
+      },
+      {
+        "id": "Q2_DIST_05",
+        "text": "A separate analysis of Oriole-2 battery module includes 65 kW for the low-temperature chamber run. It was generated during the engineering comparison and kept for traceability, but the value was an instrument limit."
+      },
+      {
+        "id": "Q2_DIST_06",
+        "text": "The the commissioning sequence notes preserve 69 kW for Oriole-2 battery module under a brief overload demonstration. This observation helps explain the test sequence, although the test did not meet the continuous-duration requirement."
+      },
+      {
+        "id": "Q2_DIST_07",
+        "text": "An engineering memo associates 73 kW with Oriole-2 battery module while documenting the earlier cell arrangement. The memo was not the controlling release record because the result was extrapolated from a single cell."
+      },
+      {
+        "id": "Q2_DIST_08",
+        "text": "A commissioning entry for Oriole-2 battery module recorded 80 kW while technicians examined the inverter-side measurement. The note was retained to explain the development history; it was not promoted to the signed result because the configuration was not the released build."
+      },
+      {
+        "id": "Q2_DIST_09",
+        "text": "Reviewers examining Oriole-2 battery module cited 82 kW from the the environmental qualification series. That reading belongs to the laboratory supply limit, and the audit trail marks it as provisional because the data were collected before protection tuning."
+      },
+      {
+        "id": "Q2_DIST_10",
+        "text": "In the technical appendix, the team logged 64 kW for Oriole-2 battery module during the reduced-voltage safety test. The entry describes a comparison condition rather than the approved measure; the measurement was taken at pack level."
+      },
+      {
+        "id": "Q2_DIST_11",
+        "text": "The archived worksheet for Oriole-2 battery module lists 71 kW after a single-cell extrapolation. Although it was checked during the first repeatability run, the record cannot establish the requested final figure because the entry was marked engineering-only."
+      },
+      {
+        "id": "Q2_DIST_12",
+        "text": "A separate analysis of Oriole-2 battery module includes 75 kW for the pre-certification firmware profile. It was generated during the supplier review and kept for traceability, but the mode was not approved for sustained use."
+      },
+      {
+        "id": "Q2_DIST_13",
+        "text": "The the pre-release audit notes preserve 67 kW for Oriole-2 battery module under the auxiliary discharge path. This observation helps explain the test sequence, although the cells exceeded the specified temperature window."
+      },
+      {
+        "id": "Q2_DIST_14",
+        "text": "An engineering memo associates 77 kW with Oriole-2 battery module while documenting the highest ten-second burst. The memo was not the controlling release record because the observation was a peak rather than a continuous rate."
+      },
+      {
+        "id": "Q2_DIST_15",
+        "text": "A commissioning entry for Oriole-2 battery module recorded 83 kW while technicians examined the previous module revision. The note was retained to explain the development history; it was not promoted to the signed result because the record was superseded by thermal testing."
+      },
+      {
+        "id": "Q2_DIST_16",
+        "text": "Reviewers examining Oriole-2 battery module cited 66 kW from the the nonconformance investigation series. That reading belongs to the airflow-assisted bench setup, and the audit trail marks it as provisional because the number came from the supply setting."
+      },
+      {
+        "id": "Q2_DIST_17",
+        "text": "In the technical appendix, the team logged 79 kW for Oriole-2 battery module during the reserve operating mode. The entry describes a comparison condition rather than the approved measure; the trial was conducted on an aged sample."
+      },
+      {
+        "id": "Q2_DIST_18",
+        "text": "The archived worksheet for Oriole-2 battery module lists 63 kW after the pack-level estimate rather than module output. Although it was checked during the equipment handover, the record cannot establish the requested final figure because the evidence did not include the required soak period."
+      },
+      {
+        "id": "Q2_DIST_19",
+        "text": "A separate analysis of Oriole-2 battery module includes 70.5 kW for the second prototype during screening. It was generated during the field rehearsal and kept for traceability, but the value was provisional."
+      },
+      {
+        "id": "Q2_DIST_20",
+        "text": "The the calibration exercise notes preserve 74.5 kW for Oriole-2 battery module under a noncontinuous engineering trial. This observation helps explain the test sequence, although the run used forced cooling unavailable in service."
+      },
+      {
+        "id": "Q2_DIST_21",
+        "text": "An engineering memo associates 81 kW with Oriole-2 battery module while documenting the peak observed before current limiting. The memo was not the controlling release record because the result belonged to a parallel module."
+      },
+      {
+        "id": "Q2_DIST_22",
+        "text": "A commissioning entry for Oriole-2 battery module recorded 62 kW while technicians examined the transport-storage configuration. The note was retained to explain the development history; it was not promoted to the signed result because the test ended before the rating interval."
+      },
+      {
+        "id": "Q2_DIST_23",
+        "text": "Reviewers examining Oriole-2 battery module cited 76.5 kW from the the reference comparison series. That reading belongs to the preliminary thermal model, and the audit trail marks it as provisional because the entry was not part of certification."
+      },
+      {
+        "id": "Q2_DIST_24",
+        "text": "In the technical appendix, the team logged 68.5 kW for Oriole-2 battery module during the aged-cell comparison sample. The entry describes a comparison condition rather than the approved measure; the value was a model prediction."
+      },
+      {
+        "id": "Q2_DIST_25",
+        "text": "The archived worksheet for Oriole-2 battery module lists 85 kW after the short-duration acceptance rehearsal. Although it was checked during the validation workshop, the record cannot establish the requested final figure because the protection system was bypassed for diagnosis."
+      },
+      {
+        "id": "Q2_DIST_26",
+        "text": "A separate analysis of Oriole-2 battery module includes 69.5 kW for the test rig's configured ceiling. It was generated during the routine service check and kept for traceability, but the reading was rounded from a preliminary display."
+      },
+      {
+        "id": "Q2_DIST_27",
+        "text": "The the archive reconstruction notes preserve 73.5 kW for Oriole-2 battery module under the module at elevated ambient temperature. This observation helps explain the test sequence, although the report classed it as a comparison only."
+      },
+      {
+        "id": "Q2_DIST_28",
+        "text": "An engineering memo associates 78.5 kW with Oriole-2 battery module while documenting an unapproved diagnostic setting. The memo was not the controlling release record because the module was operating outside its released envelope."
+      },
+      {
+        "id": "Q2_DIST_29",
+        "text": "A commissioning entry for Oriole-2 battery module recorded 61 kW while technicians examined the current-limited fallback mode. The note was retained to explain the development history; it was not promoted to the signed result because the mode was excluded from the certification scope."
+      },
+      {
+        "id": "ORIOLE2_FINAL_CERTIFICATION",
+        "text": "The final certification record approves 72 kW as the maximum continuous discharge rate for Oriole-2. A 78 kW pulse was demonstrated during a short-duration bench exercise, but that result was not rated for continuous operation. The certification panel accepted 72 kW after the thermal-soak sequence and documented it as the sustained operating limit for the released module configuration."
+      }
+    ]
+  },
+  {
+    "question_id": "Q3",
+    "question": "Which formulation code was assigned to the ceramic coating in the final controlled-release register after the revision review?",
+    "ground_truth": "Kestrel-41",
+    "acceptable_answers": [
+      "Kestrel-41",
+      "Kestrel 41"
+    ],
+    "relevant_document_id": "KESTREL_FINAL_RELEASE_REGISTER",
+    "relevant_evidence": "The controlled-release register assigns the approved ceramic coating formulation the code Kestrel-41.",
+    "documents": [
+      {
+        "id": "Q3_DIST_01",
+        "text": "A commissioning entry for ceramic coating formulation recorded Kestrel-14 while technicians examined the adhesion-screening batch. The note was retained to explain the development history; it was not promoted to the signed result because the sample failed the final adhesion threshold."
+      },
+      {
+        "id": "Q3_DIST_02",
+        "text": "Reviewers examining ceramic coating formulation cited Kestrel-40 from the the preliminary verification series. That reading belongs to a high-solids laboratory variant, and the audit trail marks it as provisional because the code belonged to a laboratory variant."
+      },
+      {
+        "id": "Q3_DIST_03",
+        "text": "In the technical appendix, the team logged Kestrel-42 for ceramic coating formulation during the earlier substrate preparation. The entry describes a comparison condition rather than the approved measure; the formulation was withdrawn before release."
+      },
+      {
+        "id": "Q3_DIST_04",
+        "text": "The archived worksheet for ceramic coating formulation lists Kestrel-17 after the salt-spray coupon series. Although it was checked during the maintenance inspection, the record cannot establish the requested final figure because the batch was not approved for production."
+      },
+      {
+        "id": "Q3_DIST_05",
+        "text": "A separate analysis of ceramic coating formulation includes Kestrel-38 for the low-temperature cure trial. It was generated during the engineering comparison and kept for traceability, but the entry described a substrate treatment."
+      },
+      {
+        "id": "Q3_DIST_06",
+        "text": "The the commissioning sequence notes preserve Kestrel-43 for ceramic coating formulation under the abrasion-resistant prototype. This observation helps explain the test sequence, although the supplier code was not the internal formulation ID."
+      },
+      {
+        "id": "Q3_DIST_07",
+        "text": "An engineering memo associates Kestrel-31 with ceramic coating formulation while documenting the supplier's reference powder. The memo was not the controlling release record because the revision board requested further testing."
+      },
+      {
+        "id": "Q3_DIST_08",
+        "text": "A commissioning entry for ceramic coating formulation recorded Kestrel-49 while technicians examined the rejected matte-finish option. The note was retained to explain the development history; it was not promoted to the signed result because the sample did not pass abrasion review."
+      },
+      {
+        "id": "Q3_DIST_09",
+        "text": "Reviewers examining ceramic coating formulation cited Kestrel-24 from the the environmental qualification series. That reading belongs to the pilot line's first coating mix, and the audit trail marks it as provisional because the mix was kept only as a control."
+      },
+      {
+        "id": "Q3_DIST_10",
+        "text": "In the technical appendix, the team logged Kestrel-37 for ceramic coating formulation during the alternate binder formulation. The entry describes a comparison condition rather than the approved measure; the entry was from an obsolete drawing."
+      },
+      {
+        "id": "Q3_DIST_11",
+        "text": "The archived worksheet for ceramic coating formulation lists Kestrel-44 after the accelerated-weathering sample. Although it was checked during the first repeatability run, the record cannot establish the requested final figure because the proposal remained unsigned."
+      },
+      {
+        "id": "Q3_DIST_12",
+        "text": "A separate analysis of ceramic coating formulation includes Kestrel-19 for the pre-revision drawing. It was generated during the supplier review and kept for traceability, but the pilot batch showed inconsistent coverage."
+      },
+      {
+        "id": "Q3_DIST_13",
+        "text": "The the pre-release audit notes preserve Kestrel-34 for ceramic coating formulation under the secondary color-matched batch. This observation helps explain the test sequence, although the sample was used only for color matching."
+      },
+      {
+        "id": "Q3_DIST_14",
+        "text": "An engineering memo associates Kestrel-45 with ceramic coating formulation while documenting the failed edge-coverage trial. The memo was not the controlling release record because the code was reserved for a different coating family."
+      },
+      {
+        "id": "Q3_DIST_15",
+        "text": "A commissioning entry for ceramic coating formulation recorded Kestrel-28 while technicians examined the small-panel demonstration. The note was retained to explain the development history; it was not promoted to the signed result because the trial preceded the locked specification."
+      },
+      {
+        "id": "Q3_DIST_16",
+        "text": "Reviewers examining ceramic coating formulation cited Kestrel-36 from the the nonconformance investigation series. That reading belongs to the archived supplier sample, and the audit trail marks it as provisional because the batch was rejected after weathering."
+      },
+      {
+        "id": "Q3_DIST_17",
+        "text": "In the technical appendix, the team logged Kestrel-47 for ceramic coating formulation during the high-gloss development route. The entry describes a comparison condition rather than the approved measure; the record was not part of the controlled register."
+      },
+      {
+        "id": "Q3_DIST_18",
+        "text": "The archived worksheet for ceramic coating formulation lists Kestrel-30 after the batch used for viscosity checks. Although it was checked during the equipment handover, the record cannot establish the requested final figure because the variant used a different binder."
+      },
+      {
+        "id": "Q3_DIST_19",
+        "text": "A separate analysis of ceramic coating formulation includes Kestrel-52 for the first production-scale trial. It was generated during the field rehearsal and kept for traceability, but the sample had not completed cure validation."
+      },
+      {
+        "id": "Q3_DIST_20",
+        "text": "The the calibration exercise notes preserve Kestrel-26 for ceramic coating formulation under the nonconforming rework lot. This observation helps explain the test sequence, although the formulation was archived, not released."
+      },
+      {
+        "id": "Q3_DIST_21",
+        "text": "An engineering memo associates Kestrel-33 with ceramic coating formulation while documenting the reference tile set. The memo was not the controlling release record because the lot was designated for rework."
+      },
+      {
+        "id": "Q3_DIST_22",
+        "text": "A commissioning entry for ceramic coating formulation recorded Kestrel-48 while technicians examined the experimental primer blend. The note was retained to explain the development history; it was not promoted to the signed result because the document was superseded during revision control."
+      },
+      {
+        "id": "Q3_DIST_23",
+        "text": "Reviewers examining ceramic coating formulation cited Kestrel-22 from the the reference comparison series. That reading belongs to the humidity-conditioning coupons, and the audit trail marks it as provisional because the mix was not evaluated at production scale."
+      },
+      {
+        "id": "Q3_DIST_24",
+        "text": "In the technical appendix, the team logged Kestrel-53 for ceramic coating formulation during the withdrawn formulation proposal. The entry describes a comparison condition rather than the approved measure; the result was a screening note."
+      },
+      {
+        "id": "Q3_DIST_25",
+        "text": "The archived worksheet for ceramic coating formulation lists Kestrel-35 after the thermal-shock comparison. Although it was checked during the validation workshop, the record cannot establish the requested final figure because the batch fell outside the approved solids range."
+      },
+      {
+        "id": "Q3_DIST_26",
+        "text": "A separate analysis of ceramic coating formulation includes Kestrel-16 for the older release candidate. It was generated during the routine service check and kept for traceability, but the board retained it only for comparison."
+      },
+      {
+        "id": "Q3_DIST_27",
+        "text": "The the archive reconstruction notes preserve Kestrel-46 for ceramic coating formulation under the trial with modified cure time. This observation helps explain the test sequence, although the code referred to a primer rather than topcoat."
+      },
+      {
+        "id": "Q3_DIST_28",
+        "text": "An engineering memo associates Kestrel-29 with ceramic coating formulation while documenting the laboratory control mixture. The memo was not the controlling release record because the release signature was absent."
+      },
+      {
+        "id": "Q3_DIST_29",
+        "text": "A commissioning entry for ceramic coating formulation recorded Kestrel-55 while technicians examined the alternate ceramic loading. The note was retained to explain the development history; it was not promoted to the signed result because the record belonged to an earlier development gate."
+      },
+      {
+        "id": "KESTREL_FINAL_RELEASE_REGISTER",
+        "text": "The controlled-release register assigns the approved ceramic coating formulation the code Kestrel-41. During development, Kestrel-39 was used for adhesion screening and Kestrel-42 was evaluated as a higher-solids alternative. The revision board selected Kestrel-41 for the production specification and locked that identifier in the signed release entry; the other codes remain experimental references."
+      }
+    ]
+  },
+  {
+    "question_id": "Q4",
+    "question": "What median packet-recovery time did the final field-trial report verify for relay system Nacre after a link interruption?",
+    "ground_truth": "3.8 seconds",
+    "acceptable_answers": [
+      "3.8 seconds",
+      "3.8 s",
+      "3.8 sec"
+    ],
+    "relevant_document_id": "NACRE_FINAL_FIELD_TRIAL",
+    "relevant_evidence": "The final field-trial report gives a median packet-recovery time of 3.8 seconds for Nacre after a simulated link interruption.",
+    "documents": [
+      {
+        "id": "Q4_DIST_01",
+        "text": "A commissioning entry for Nacre relay system recorded 3.2 seconds while technicians examined the best-case laboratory retry. The note was retained to explain the development history; it was not promoted to the signed result because it was a best-case result, not the median."
+      },
+      {
+        "id": "Q4_DIST_02",
+        "text": "Reviewers examining Nacre relay system cited 3.5 seconds from the the preliminary verification series. That reading belongs to a congested channel during peak traffic, and the audit trail marks it as provisional because the run used a different protocol profile."
+      },
+      {
+        "id": "Q4_DIST_03",
+        "text": "In the technical appendix, the team logged 4.0 seconds for Nacre relay system during the first firmware build. The entry describes a comparison condition rather than the approved measure; the firmware was not the release candidate."
+      },
+      {
+        "id": "Q4_DIST_04",
+        "text": "The archived worksheet for Nacre relay system lists 4.2 seconds after a secondary relay node. Although it was checked during the maintenance inspection, the record cannot establish the requested final figure because the timing source failed synchronization checks."
+      },
+      {
+        "id": "Q4_DIST_05",
+        "text": "A separate analysis of Nacre relay system includes 2.9 seconds for the shortest observed interruption. It was generated during the engineering comparison and kept for traceability, but the sample included a corrupted timestamp."
+      },
+      {
+        "id": "Q4_DIST_06",
+        "text": "The the commissioning sequence notes preserve 4.5 seconds for Nacre relay system under the rural test site with weak signal. This observation helps explain the test sequence, although the observation came from a bench loopback."
+      },
+      {
+        "id": "Q4_DIST_07",
+        "text": "An engineering memo associates 5.0 seconds with Nacre relay system while documenting a packet queue after cold restart. The memo was not the controlling release record because the test had background traffic disabled."
+      },
+      {
+        "id": "Q4_DIST_08",
+        "text": "A commissioning entry for Nacre relay system recorded 3.1 seconds while technicians examined the diagnostic loopback test. The note was retained to explain the development history; it was not promoted to the signed result because the value was a controller estimate."
+      },
+      {
+        "id": "Q4_DIST_09",
+        "text": "Reviewers examining Nacre relay system cited 4.7 seconds from the the environmental qualification series. That reading belongs to a run with background traffic disabled, and the audit trail marks it as provisional because the run was excluded as an outlier."
+      },
+      {
+        "id": "Q4_DIST_10",
+        "text": "In the technical appendix, the team logged 5.4 seconds for Nacre relay system during the longest observed interruption. The entry describes a comparison condition rather than the approved measure; the node was not part of the final route."
+      },
+      {
+        "id": "Q4_DIST_11",
+        "text": "The archived worksheet for Nacre relay system lists 2.7 seconds after a single-hop bench arrangement. Although it was checked during the first repeatability run, the record cannot establish the requested final figure because the measurement covered only one hop."
+      },
+      {
+        "id": "Q4_DIST_12",
+        "text": "A separate analysis of Nacre relay system includes 3.9 seconds for the pre-field-trial simulation. It was generated during the supplier review and kept for traceability, but the interruption did not meet the trial definition."
+      },
+      {
+        "id": "Q4_DIST_13",
+        "text": "The the pre-release audit notes preserve 4.3 seconds for Nacre relay system under the backup antenna path. This observation helps explain the test sequence, although the result was from a pilot run."
+      },
+      {
+        "id": "Q4_DIST_14",
+        "text": "An engineering memo associates 3.4 seconds with Nacre relay system while documenting the median of an unfiltered pilot set. The memo was not the controlling release record because the retry sequence was incomplete."
+      },
+      {
+        "id": "Q4_DIST_15",
+        "text": "A commissioning entry for Nacre relay system recorded 5.1 seconds while technicians examined the alternate timing source. The note was retained to explain the development history; it was not promoted to the signed result because the observation described a minimum rather than a median."
+      },
+      {
+        "id": "Q4_DIST_16",
+        "text": "Reviewers examining Nacre relay system cited 2.8 seconds from the the nonconformance investigation series. That reading belongs to a maintenance window with low traffic, and the audit trail marks it as provisional because the test was conducted during maintenance."
+      },
+      {
+        "id": "Q4_DIST_17",
+        "text": "In the technical appendix, the team logged 4.1 seconds for Nacre relay system during a packet batch marked for retest. The entry describes a comparison condition rather than the approved measure; the record was not independently verified."
+      },
+      {
+        "id": "Q4_DIST_18",
+        "text": "The archived worksheet for Nacre relay system lists 3.6 seconds after the urban route with repeated handoffs. Although it was checked during the equipment handover, the record cannot establish the requested final figure because the fallback path was enabled."
+      },
+      {
+        "id": "Q4_DIST_19",
+        "text": "A separate analysis of Nacre relay system includes 4.8 seconds for the first reconnect after power cycling. It was generated during the field rehearsal and kept for traceability, but the value came from a secondary antenna."
+      },
+      {
+        "id": "Q4_DIST_20",
+        "text": "The the calibration exercise notes preserve 5.6 seconds for Nacre relay system under a run with the fallback route enabled. This observation helps explain the test sequence, although the report marked it diagnostic-only."
+      },
+      {
+        "id": "Q4_DIST_21",
+        "text": "An engineering memo associates 3.0 seconds with Nacre relay system while documenting the controller's internal estimate. The memo was not the controlling release record because the sample was not timestamp-valid."
+      },
+      {
+        "id": "Q4_DIST_22",
+        "text": "A commissioning entry for Nacre relay system recorded 4.4 seconds while technicians examined the test harness rather than the live relay. The note was retained to explain the development history; it was not promoted to the signed result because the event was a cold-start delay."
+      },
+      {
+        "id": "Q4_DIST_23",
+        "text": "Reviewers examining Nacre relay system cited 3.3 seconds from the the reference comparison series. That reading belongs to the pre-release firmware image, and the audit trail marks it as provisional because the measurement was not taken after link loss."
+      },
+      {
+        "id": "Q4_DIST_24",
+        "text": "In the technical appendix, the team logged 5.2 seconds for Nacre relay system during a trial with one node removed. The entry describes a comparison condition rather than the approved measure; the data were superseded by the field trial."
+      },
+      {
+        "id": "Q4_DIST_25",
+        "text": "The archived worksheet for Nacre relay system lists 2.6 seconds after the minimum retry interval. Although it was checked during the validation workshop, the record cannot establish the requested final figure because the value described a different relay node."
+      },
+      {
+        "id": "Q4_DIST_26",
+        "text": "A separate analysis of Nacre relay system includes 4.6 seconds for the signal recovery threshold check. It was generated during the routine service check and kept for traceability, but the run used a reduced traffic load."
+      },
+      {
+        "id": "Q4_DIST_27",
+        "text": "The the archive reconstruction notes preserve 3.7 seconds for Nacre relay system under a separate protocol profile. This observation helps explain the test sequence, although the record was an engineering estimate."
+      },
+      {
+        "id": "Q4_DIST_28",
+        "text": "An engineering memo associates 5.5 seconds with Nacre relay system while documenting a timestamp-misaligned observation. The memo was not the controlling release record because the sample did not pass the inclusion criteria."
+      },
+      {
+        "id": "Q4_DIST_29",
+        "text": "A commissioning entry for Nacre relay system recorded 3.1 seconds while technicians examined the secondary link under interference. The note was retained to explain the development history; it was not promoted to the signed result because the result belonged to another route."
+      },
+      {
+        "id": "NACRE_FINAL_FIELD_TRIAL",
+        "text": "The final field-trial report gives a median packet-recovery time of 3.8 seconds for Nacre after a simulated link interruption. The fastest successful recovery was 2.9 seconds and the slowest valid recovery was 5.4 seconds, but neither extreme represents typical performance. Across the accepted trial set, the verified median was 3.8 seconds; retries rejected for corrupted timestamps were excluded."
+      }
+    ]
+  },
+  {
+    "question_id": "Q5",
+    "question": "How many sealed sample containers were accepted into cold-storage inventory after the final audit of expedition Morrow?",
+    "ground_truth": "164",
+    "acceptable_answers": [
+      "164",
+      "164 containers",
+      "164 sealed containers"
+    ],
+    "relevant_document_id": "MORROW_FINAL_INVENTORY_AUDIT",
+    "relevant_evidence": "The final inventory audit accepted 164 sealed sample containers into cold storage for expedition Morrow.",
+    "documents": [
+      {
+        "id": "Q5_DIST_01",
+        "text": "A commissioning entry for expedition Morrow sample inventory recorded 158 containers while technicians examined the pre-departure packing manifest. The note was retained to explain the development history; it was not promoted to the signed result because it was recorded before seal inspection."
+      },
+      {
+        "id": "Q5_DIST_02",
+        "text": "Reviewers examining expedition Morrow sample inventory cited 161 containers from the the preliminary verification series. That reading belongs to the receiving scanner before inspection, and the audit trail marks it as provisional because the total included units later quarantined."
+      },
+      {
+        "id": "Q5_DIST_03",
+        "text": "In the technical appendix, the team logged 166 containers for expedition Morrow sample inventory during the northern storage crate group. The entry describes a comparison condition rather than the approved measure; the tally belonged to a different storage bay."
+      },
+      {
+        "id": "Q5_DIST_04",
+        "text": "The archived worksheet for expedition Morrow sample inventory lists 169 containers after the field team's provisional tally. Although it was checked during the maintenance inspection, the record cannot establish the requested final figure because the figure was a dispatch count, not an accepted count."
+      },
+      {
+        "id": "Q5_DIST_05",
+        "text": "A separate analysis of expedition Morrow sample inventory includes 171 containers for all units unloaded at the dock. It was generated during the engineering comparison and kept for traceability, but the manifest contained duplicate barcodes."
+      },
+      {
+        "id": "Q5_DIST_06",
+        "text": "The the commissioning sequence notes preserve 155 containers for expedition Morrow sample inventory under the first seal-verification pass. This observation helps explain the test sequence, although the worksheet had not been reconciled."
+      },
+      {
+        "id": "Q5_DIST_07",
+        "text": "An engineering memo associates 163 containers with expedition Morrow sample inventory while documenting the containers assigned to core samples. The memo was not the controlling release record because the count included empty transport cases."
+      },
+      {
+        "id": "Q5_DIST_08",
+        "text": "A commissioning entry for expedition Morrow sample inventory recorded 167 containers while technicians examined the return shipment before quarantine. The note was retained to explain the development history; it was not promoted to the signed result because the units were still awaiting custody review."
+      },
+      {
+        "id": "Q5_DIST_09",
+        "text": "Reviewers examining expedition Morrow sample inventory cited 173 containers from the the environmental qualification series. That reading belongs to the cold-room shelf allocation, and the audit trail marks it as provisional because the entry referred to sample kits, not containers."
+      },
+      {
+        "id": "Q5_DIST_10",
+        "text": "In the technical appendix, the team logged 160 containers for expedition Morrow sample inventory during the count from expedition lead's notebook. The entry describes a comparison condition rather than the approved measure; the total included a separate reserve."
+      },
+      {
+        "id": "Q5_DIST_11",
+        "text": "The archived worksheet for expedition Morrow sample inventory lists 165 containers after the spare-container reserve. Although it was checked during the first repeatability run, the record cannot establish the requested final figure because the scan was repeated and contained duplicates."
+      },
+      {
+        "id": "Q5_DIST_12",
+        "text": "A separate analysis of expedition Morrow sample inventory includes 152 containers for the preliminary customs declaration. It was generated during the supplier review and kept for traceability, but the figure was a pre-departure estimate."
+      },
+      {
+        "id": "Q5_DIST_13",
+        "text": "The the pre-release audit notes preserve 168 containers for expedition Morrow sample inventory under the units with readable external labels. This observation helps explain the test sequence, although the units did not pass seal-history verification."
+      },
+      {
+        "id": "Q5_DIST_14",
+        "text": "An engineering memo associates 175 containers with expedition Morrow sample inventory while documenting the count before broken seals were isolated. The memo was not the controlling release record because the count was from a previous expedition."
+      },
+      {
+        "id": "Q5_DIST_15",
+        "text": "A commissioning entry for expedition Morrow sample inventory recorded 157 containers while technicians examined the transport carrier's handover sheet. The note was retained to explain the development history; it was not promoted to the signed result because the entry excluded the final receiving inspection."
+      },
+      {
+        "id": "Q5_DIST_16",
+        "text": "Reviewers examining expedition Morrow sample inventory cited 162 containers from the the nonconformance investigation series. That reading belongs to the duplicate barcode report, and the audit trail marks it as provisional because the record was provisional."
+      },
+      {
+        "id": "Q5_DIST_17",
+        "text": "In the technical appendix, the team logged 170 containers for expedition Morrow sample inventory during the east-side storage bay. The entry describes a comparison condition rather than the approved measure; the total included calibration blanks."
+      },
+      {
+        "id": "Q5_DIST_18",
+        "text": "The archived worksheet for expedition Morrow sample inventory lists 154 containers after the number of containers dispatched. Although it was checked during the equipment handover, the record cannot establish the requested final figure because the count came from a carrier handover."
+      },
+      {
+        "id": "Q5_DIST_19",
+        "text": "A separate analysis of expedition Morrow sample inventory includes 176 containers for the reconciliation worksheet before sign-off. It was generated during the field rehearsal and kept for traceability, but the tally was not approved by the audit lead."
+      },
+      {
+        "id": "Q5_DIST_20",
+        "text": "The the calibration exercise notes preserve 159 containers for expedition Morrow sample inventory under the sample kits rather than individual containers. This observation helps explain the test sequence, although the number described dispatched units."
+      },
+      {
+        "id": "Q5_DIST_21",
+        "text": "An engineering memo associates 172 containers with expedition Morrow sample inventory while documenting the inventory count from the prior expedition. The memo was not the controlling release record because the count preceded quarantine."
+      },
+      {
+        "id": "Q5_DIST_22",
+        "text": "A commissioning entry for expedition Morrow sample inventory recorded 150 containers while technicians examined the units physically present at unloading. The note was retained to explain the development history; it was not promoted to the signed result because the storage allocation was not the accepted inventory."
+      },
+      {
+        "id": "Q5_DIST_23",
+        "text": "Reviewers examining expedition Morrow sample inventory cited 182 containers from the the reference comparison series. That reading belongs to the container count including calibration blanks, and the audit trail marks it as provisional because the units had not yet entered controlled storage."
+      },
+      {
+        "id": "Q5_DIST_24",
+        "text": "In the technical appendix, the team logged 181 containers for expedition Morrow sample inventory during the archive box subtotal. The entry describes a comparison condition rather than the approved measure; the subtotal covered only one sample group."
+      },
+      {
+        "id": "Q5_DIST_25",
+        "text": "The archived worksheet for expedition Morrow sample inventory lists 156 containers after the first electronic manifest import. Although it was checked during the validation workshop, the record cannot establish the requested final figure because the record included damaged containers."
+      },
+      {
+        "id": "Q5_DIST_26",
+        "text": "A separate analysis of expedition Morrow sample inventory includes 174 containers for the count after a partial rescan. It was generated during the routine service check and kept for traceability, but the reconciliation identified duplicate entries."
+      },
+      {
+        "id": "Q5_DIST_27",
+        "text": "The the archive reconstruction notes preserve 153 containers for expedition Morrow sample inventory under the non-biological sample group. This observation helps explain the test sequence, although the number was copied from an outdated manifest."
+      },
+      {
+        "id": "Q5_DIST_28",
+        "text": "An engineering memo associates 178 containers with expedition Morrow sample inventory while documenting the provisional cold-store reservation. The memo was not the controlling release record because the electronic import had not been corrected."
+      },
+      {
+        "id": "Q5_DIST_29",
+        "text": "A commissioning entry for expedition Morrow sample inventory recorded 166 containers while technicians examined the count recorded by the field station. The note was retained to explain the development history; it was not promoted to the signed result because the note counted packages rather than sealed units."
+      },
+      {
+        "id": "MORROW_FINAL_INVENTORY_AUDIT",
+        "text": "The final inventory audit accepted 164 sealed sample containers into cold storage for expedition Morrow. The receiving team initially scanned 171 units, but seven were quarantined because their seal histories could not be reconciled with the transfer manifest. The signed inventory therefore records 164 accepted containers, not the larger scan count or the pre-departure packing estimate."
+      }
+    ]
+  },
+  {
+    "question_id": "Q6",
+    "question": "What salinity, in PSU, did the final laboratory assay confirm for water collected at station Delta-6?",
+    "ground_truth": "34.7 PSU",
+    "acceptable_answers": [
+      "34.7 PSU",
+      "34.7"
+    ],
+    "relevant_document_id": "DELTA6_FINAL_LAB_ASSAY",
+    "relevant_evidence": "The final laboratory assay confirmed a salinity of 34.7 PSU for the water sample collected at station Delta-6.",
+    "documents": [
+      {
+        "id": "Q6_DIST_01",
+        "text": "A commissioning entry for Delta-6 water sample recorded 34.1 PSU while technicians examined the handheld meter at collection. The note was retained to explain the development history; it was not promoted to the signed result because the field meter had not been temperature-corrected."
+      },
+      {
+        "id": "Q6_DIST_02",
+        "text": "Reviewers examining Delta-6 water sample cited 34.3 PSU from the the preliminary verification series. That reading belongs to a nearby surface-water station, and the audit trail marks it as provisional because the record belonged to a nearby station."
+      },
+      {
+        "id": "Q6_DIST_03",
+        "text": "In the technical appendix, the team logged 34.5 PSU for Delta-6 water sample during the conductivity cross-check before correction. The entry describes a comparison condition rather than the approved measure; the bottle was not the designated sample."
+      },
+      {
+        "id": "Q6_DIST_04",
+        "text": "The archived worksheet for Delta-6 water sample lists 34.9 PSU after the duplicate bottle stored on deck. Although it was checked during the maintenance inspection, the record cannot establish the requested final figure because the value was a calibration standard."
+      },
+      {
+        "id": "Q6_DIST_05",
+        "text": "A separate analysis of Delta-6 water sample includes 35.0 PSU for the upper water column during the first pass. It was generated during the engineering comparison and kept for traceability, but the reading was an estimate rather than an assay."
+      },
+      {
+        "id": "Q6_DIST_06",
+        "text": "The the commissioning sequence notes preserve 33.8 PSU for Delta-6 water sample under the calibration standard used that morning. This observation helps explain the test sequence, although the replicate had not passed review."
+      },
+      {
+        "id": "Q6_DIST_07",
+        "text": "An engineering memo associates 35.2 PSU with Delta-6 water sample while documenting the sample before temperature adjustment. The memo was not the controlling release record because the sensor channel was uncorrected."
+      },
+      {
+        "id": "Q6_DIST_08",
+        "text": "A commissioning entry for Delta-6 water sample recorded 34.2 PSU while technicians examined the bottom-water probe on the adjacent transect. The note was retained to explain the development history; it was not promoted to the signed result because the result was modelled, not measured."
+      },
+      {
+        "id": "Q6_DIST_09",
+        "text": "Reviewers examining Delta-6 water sample cited 35.4 PSU from the the environmental qualification series. That reading belongs to a rapid field estimate during retrieval, and the audit trail marks it as provisional because the sample was exposed during storage."
+      },
+      {
+        "id": "Q6_DIST_10",
+        "text": "In the technical appendix, the team logged 33.9 PSU for Delta-6 water sample during the instrument's nominal reference solution. The entry describes a comparison condition rather than the approved measure; the entry referred to a different depth."
+      },
+      {
+        "id": "Q6_DIST_11",
+        "text": "The archived worksheet for Delta-6 water sample lists 34.6 PSU after the previous day's station reading. Although it was checked during the first repeatability run, the record cannot establish the requested final figure because the instrument was undergoing drift checks."
+      },
+      {
+        "id": "Q6_DIST_12",
+        "text": "A separate analysis of Delta-6 water sample includes 35.1 PSU for the sample after evaporation in an open vial. It was generated during the supplier review and kept for traceability, but the value preceded laboratory confirmation."
+      },
+      {
+        "id": "Q6_DIST_13",
+        "text": "The the pre-release audit notes preserve 34.0 PSU for Delta-6 water sample under the offshore control station. This observation helps explain the test sequence, although the water was collected on another survey."
+      },
+      {
+        "id": "Q6_DIST_14",
+        "text": "An engineering memo associates 35.6 PSU with Delta-6 water sample while documenting the first replicate before settling. The memo was not the controlling release record because the record was a preliminary worksheet."
+      },
+      {
+        "id": "Q6_DIST_15",
+        "text": "A commissioning entry for Delta-6 water sample recorded 34.4 PSU while technicians examined the salinity logger's uncorrected channel. The note was retained to explain the development history; it was not promoted to the signed result because the temperature correction had not been applied."
+      },
+      {
+        "id": "Q6_DIST_16",
+        "text": "Reviewers examining Delta-6 water sample cited 33.7 PSU from the the nonconformance investigation series. That reading belongs to the water collected during the approach, and the audit trail marks it as provisional because the sample seal did not match the manifest."
+      },
+      {
+        "id": "Q6_DIST_17",
+        "text": "In the technical appendix, the team logged 35.3 PSU for Delta-6 water sample during the secondary bottle with a different seal. The entry describes a comparison condition rather than the approved measure; the figure came from an adjacent transect."
+      },
+      {
+        "id": "Q6_DIST_18",
+        "text": "The archived worksheet for Delta-6 water sample lists 34.8 PSU after the instrument drift check. Although it was checked during the equipment handover, the record cannot establish the requested final figure because the reading was from a control solution."
+      },
+      {
+        "id": "Q6_DIST_19",
+        "text": "A separate analysis of Delta-6 water sample includes 36.0 PSU for a modelled regional background value. It was generated during the field rehearsal and kept for traceability, but the value was copied from the prior day."
+      },
+      {
+        "id": "Q6_DIST_20",
+        "text": "The the calibration exercise notes preserve 34.2 PSU for Delta-6 water sample under the near-surface reading after rainfall. This observation helps explain the test sequence, although the record described a rapid field estimate."
+      },
+      {
+        "id": "Q6_DIST_21",
+        "text": "An engineering memo associates 35.5 PSU with Delta-6 water sample while documenting the archived sample from the prior survey. The memo was not the controlling release record because the sample had not completed replicate testing."
+      },
+      {
+        "id": "Q6_DIST_22",
+        "text": "A commissioning entry for Delta-6 water sample recorded 33.5 PSU while technicians examined the calibration bath rather than seawater. The note was retained to explain the development history; it was not promoted to the signed result because the result was from a different bottle."
+      },
+      {
+        "id": "Q6_DIST_23",
+        "text": "Reviewers examining Delta-6 water sample cited 34.9 PSU from the the reference comparison series. That reading belongs to the first assay before replicate reconciliation, and the audit trail marks it as provisional because the instrument was outside its calibration window."
+      },
+      {
+        "id": "Q6_DIST_24",
+        "text": "In the technical appendix, the team logged 35.7 PSU for Delta-6 water sample during the inlet channel near the research vessel. The entry describes a comparison condition rather than the approved measure; the reading was not station-specific."
+      },
+      {
+        "id": "Q6_DIST_25",
+        "text": "The archived worksheet for Delta-6 water sample lists 34.1 PSU after the sample measured at a different temperature. Although it was checked during the validation workshop, the record cannot establish the requested final figure because the measurement was taken before settling."
+      },
+      {
+        "id": "Q6_DIST_26",
+        "text": "A separate analysis of Delta-6 water sample includes 36.2 PSU for the freshwater mixing boundary. It was generated during the routine service check and kept for traceability, but the value was an uncorrected conductivity conversion."
+      },
+      {
+        "id": "Q6_DIST_27",
+        "text": "The the archive reconstruction notes preserve 33.6 PSU for Delta-6 water sample under the spare sensor's diagnostic output. This observation helps explain the test sequence, although the sample was not part of the final assay."
+      },
+      {
+        "id": "Q6_DIST_28",
+        "text": "An engineering memo associates 35.8 PSU with Delta-6 water sample while documenting the adjacent station's bottom sample. The memo was not the controlling release record because the entry was superseded by the signed report."
+      },
+      {
+        "id": "Q6_DIST_29",
+        "text": "A commissioning entry for Delta-6 water sample recorded 34.4 PSU while technicians examined the provisional shipboard worksheet. The note was retained to explain the development history; it was not promoted to the signed result because the record belonged to the approach route."
+      },
+      {
+        "id": "DELTA6_FINAL_LAB_ASSAY",
+        "text": "The final laboratory assay confirmed a salinity of 34.7 PSU for the water sample collected at station Delta-6. The field meter had displayed 34.5 PSU at collection, while the conductivity check suggested a value near 35.0 PSU. After laboratory temperature correction and replicate review, the signed assay retained 34.7 PSU as the confirmed sample result."
+      }
+    ]
+  },
+  {
+    "question_id": "Q7",
+    "question": "What span did the revised site plan approve for the west access bridge in project Alder?",
+    "ground_truth": "86.4 metres",
+    "acceptable_answers": [
+      "86.4 metres",
+      "86.4 m",
+      "86.4 meters"
+    ],
+    "relevant_document_id": "ALDER_REVISED_SITE_PLAN",
+    "relevant_evidence": "The revised site plan approves an 86.4-metre span for the west access bridge in project Alder.",
+    "documents": [
+      {
+        "id": "Q7_DIST_01",
+        "text": "A commissioning entry for project Alder west access bridge recorded 83.6 metres while technicians examined the earliest concept drawing. The note was retained to explain the development history; it was not promoted to the signed result because the drawing was superseded after ground investigation."
+      },
+      {
+        "id": "Q7_DIST_02",
+        "text": "Reviewers examining project Alder west access bridge cited 84.0 metres from the the preliminary verification series. That reading belongs to the east access bridge on the same site, and the audit trail marks it as provisional because the measurement belonged to the east crossing."
+      },
+      {
+        "id": "Q7_DIST_03",
+        "text": "In the technical appendix, the team logged 85.2 metres for project Alder west access bridge during the approach-ramp length. The entry describes a comparison condition rather than the approved measure; the figure described an approach rather than the bridge."
+      },
+      {
+        "id": "Q7_DIST_04",
+        "text": "The archived worksheet for project Alder west access bridge lists 87.0 metres after the temporary construction crossing. Although it was checked during the maintenance inspection, the record cannot establish the requested final figure because the temporary structure was not part of the permanent works."
+      },
+      {
+        "id": "Q7_DIST_05",
+        "text": "A separate analysis of project Alder west access bridge includes 88.4 metres for the span before pier relocation. It was generated during the engineering comparison and kept for traceability, but the pier layout changed after review."
+      },
+      {
+        "id": "Q7_DIST_06",
+        "text": "The the commissioning sequence notes preserve 91.2 metres for project Alder west access bridge under the preliminary survey baseline. This observation helps explain the test sequence, although the value was a preliminary survey estimate."
+      },
+      {
+        "id": "Q7_DIST_07",
+        "text": "An engineering memo associates 82.8 metres with project Alder west access bridge while documenting the maintenance footbridge. The memo was not the controlling release record because the feature was a culvert, not a bridge."
+      },
+      {
+        "id": "Q7_DIST_08",
+        "text": "A commissioning entry for project Alder west access bridge recorded 85.8 metres while technicians examined the northern drainage culvert. The note was retained to explain the development history; it was not promoted to the signed result because the dimension included a different datum."
+      },
+      {
+        "id": "Q7_DIST_09",
+        "text": "Reviewers examining project Alder west access bridge cited 89.1 metres from the the environmental qualification series. That reading belongs to the revised abutment-to-road dimension, and the audit trail marks it as provisional because the design authority had not signed the option."
+      },
+      {
+        "id": "Q7_DIST_10",
+        "text": "In the technical appendix, the team logged 80.4 metres for project Alder west access bridge during the original contractor estimate. The entry describes a comparison condition rather than the approved measure; the figure was rounded for the concept package."
+      },
+      {
+        "id": "Q7_DIST_11",
+        "text": "The archived worksheet for project Alder west access bridge lists 86.0 metres after the bridge deck excluding end bearings. Although it was checked during the first repeatability run, the record cannot establish the requested final figure because the drawing was marked for review only."
+      },
+      {
+        "id": "Q7_DIST_12",
+        "text": "A separate analysis of project Alder west access bridge includes 87.6 metres for the geotechnical option B layout. It was generated during the supplier review and kept for traceability, but the alignment was rejected."
+      },
+      {
+        "id": "Q7_DIST_13",
+        "text": "The the pre-release audit notes preserve 90.0 metres for project Alder west access bridge under the southern service crossing. This observation helps explain the test sequence, although the span belonged to another structure."
+      },
+      {
+        "id": "Q7_DIST_14",
+        "text": "An engineering memo associates 83.2 metres with project Alder west access bridge while documenting the temporary detour alignment. The memo was not the controlling release record because the measurement included approach plates."
+      },
+      {
+        "id": "Q7_DIST_15",
+        "text": "A commissioning entry for project Alder west access bridge recorded 88.8 metres while technicians examined the span measured along the skew. The note was retained to explain the development history; it was not promoted to the signed result because the record used an obsolete chainage reference."
+      },
+      {
+        "id": "Q7_DIST_16",
+        "text": "Reviewers examining project Alder west access bridge cited 92.4 metres from the the nonconformance investigation series. That reading belongs to the structural model's rounded output, and the audit trail marks it as provisional because the value came from a contractor proposal."
+      },
+      {
+        "id": "Q7_DIST_17",
+        "text": "In the technical appendix, the team logged 84.8 metres for project Alder west access bridge during the east-side foundation layout. The entry describes a comparison condition rather than the approved measure; the dimension was not an approved structural span."
+      },
+      {
+        "id": "Q7_DIST_18",
+        "text": "The archived worksheet for project Alder west access bridge lists 86.8 metres after the first issued-for-review drawing. Although it was checked during the equipment handover, the record cannot establish the requested final figure because the document predated the geotechnical report."
+      },
+      {
+        "id": "Q7_DIST_19",
+        "text": "A separate analysis of project Alder west access bridge includes 89.6 metres for the bridge with a provisional pier. It was generated during the field rehearsal and kept for traceability, but the measurement covered temporary works."
+      },
+      {
+        "id": "Q7_DIST_20",
+        "text": "The the calibration exercise notes preserve 81.6 metres for project Alder west access bridge under the access road between chainage markers. This observation helps explain the test sequence, although the drawing was withdrawn."
+      },
+      {
+        "id": "Q7_DIST_21",
+        "text": "An engineering memo associates 87.2 metres with project Alder west access bridge while documenting the construction staging plan. The memo was not the controlling release record because the figure described deck length, not clear span."
+      },
+      {
+        "id": "Q7_DIST_22",
+        "text": "A commissioning entry for project Alder west access bridge recorded 90.8 metres while technicians examined the neighboring service bridge. The note was retained to explain the development history; it was not promoted to the signed result because the value was an estimate rather than a controlled dimension."
+      },
+      {
+        "id": "Q7_DIST_23",
+        "text": "Reviewers examining project Alder west access bridge cited 82.4 metres from the the reference comparison series. That reading belongs to the design before ground investigation, and the audit trail marks it as provisional because the entry referred to an alternate alignment."
+      },
+      {
+        "id": "Q7_DIST_24",
+        "text": "In the technical appendix, the team logged 85.6 metres for project Alder west access bridge during the deck length including approach plates. The entry describes a comparison condition rather than the approved measure; the plan was not the revised signed issue."
+      },
+      {
+        "id": "Q7_DIST_25",
+        "text": "The archived worksheet for project Alder west access bridge lists 93.0 metres after the alternate alignment on the west boundary. Although it was checked during the validation workshop, the record cannot establish the requested final figure because the structure was outside the west bridge scope."
+      },
+      {
+        "id": "Q7_DIST_26",
+        "text": "A separate analysis of project Alder west access bridge includes 84.4 metres for the span from the superseded topographic survey. It was generated during the routine service check and kept for traceability, but the measurement was taken before pier relocation."
+      },
+      {
+        "id": "Q7_DIST_27",
+        "text": "The the archive reconstruction notes preserve 88.0 metres for project Alder west access bridge under the embankment opening rather than bridge span. This observation helps explain the test sequence, although the number was copied from an earlier package."
+      },
+      {
+        "id": "Q7_DIST_28",
+        "text": "An engineering memo associates 91.6 metres with project Alder west access bridge while documenting the contractor's value-engineered proposal. The memo was not the controlling release record because the dimension included the embankment opening."
+      },
+      {
+        "id": "Q7_DIST_29",
+        "text": "A commissioning entry for project Alder west access bridge recorded 83.8 metres while technicians examined the temporary works drawing. The note was retained to explain the development history; it was not promoted to the signed result because the record was a construction staging note."
+      },
+      {
+        "id": "ALDER_REVISED_SITE_PLAN",
+        "text": "The revised site plan approves an 86.4-metre span for the west access bridge in project Alder. An earlier concept drawing showed 84.0 metres, while the east bridge remained at 91.2 metres. Following the geotechnical review, the design authority signed 86.4 metres as the west crossing's approved span; temporary access and approach-ramp dimensions are listed separately."
+      }
+    ]
+  },
+  {
+    "question_id": "Q8",
+    "question": "Which firmware build was retained in the signed deployment manifest for the final Sable-3 sensor-array rollout?",
+    "ground_truth": "5.12.8",
+    "acceptable_answers": [
+      "5.12.8",
+      "build 5.12.8",
+      "firmware 5.12.8"
+    ],
+    "relevant_document_id": "SABLE3_FINAL_DEPLOYMENT_MANIFEST",
+    "relevant_evidence": "The signed deployment manifest retains firmware build 5.12.8 for the final Sable-3 sensor-array rollout.",
+    "documents": [
+      {
+        "id": "Q8_DIST_01",
+        "text": "A commissioning entry for Sable-3 sensor array recorded 5.12.6 while technicians examined the previous stable release. The note was retained to explain the development history; it was not promoted to the signed result because it was superseded before the deployment freeze."
+      },
+      {
+        "id": "Q8_DIST_02",
+        "text": "Reviewers examining Sable-3 sensor array cited 5.12.9 from the the preliminary verification series. That reading belongs to the internal diagnostic branch, and the audit trail marks it as provisional because the branch was never approved for field use."
+      },
+      {
+        "id": "Q8_DIST_03",
+        "text": "In the technical appendix, the team logged 5.13.0 for Sable-3 sensor array during the laboratory integration image. The entry describes a comparison condition rather than the approved measure; the image contained diagnostic logging."
+      },
+      {
+        "id": "Q8_DIST_04",
+        "text": "The archived worksheet for Sable-3 sensor array lists 5.11.8 after the first field-test candidate. Although it was checked during the maintenance inspection, the record cannot establish the requested final figure because the candidate failed a compatibility check."
+      },
+      {
+        "id": "Q8_DIST_05",
+        "text": "A separate analysis of Sable-3 sensor array includes 5.12.4 for the bootloader compatibility check. It was generated during the engineering comparison and kept for traceability, but the package was for bootloader testing only."
+      },
+      {
+        "id": "Q8_DIST_06",
+        "text": "The the commissioning sequence notes preserve 5.13.1 for Sable-3 sensor array under the unreleased telemetry patch. This observation helps explain the test sequence, although the build was not signed by the release manager."
+      },
+      {
+        "id": "Q8_DIST_07",
+        "text": "An engineering memo associates 5.10.8 with Sable-3 sensor array while documenting the maintenance recovery package. The memo was not the controlling release record because the image was retained for rollback."
+      },
+      {
+        "id": "Q8_DIST_08",
+        "text": "A commissioning entry for Sable-3 sensor array recorded 5.12.7 while technicians examined the candidate with verbose logging. The note was retained to explain the development history; it was not promoted to the signed result because the patch had not completed regression testing."
+      },
+      {
+        "id": "Q8_DIST_09",
+        "text": "Reviewers examining Sable-3 sensor array cited 5.14.0 from the the environmental qualification series. That reading belongs to the next-quarter feature branch, and the audit trail marks it as provisional because the code belonged to a future feature branch."
+      },
+      {
+        "id": "Q8_DIST_10",
+        "text": "In the technical appendix, the team logged 5.11.6 for Sable-3 sensor array during the factory calibration station. The entry describes a comparison condition rather than the approved measure; the package was used only in the factory."
+      },
+      {
+        "id": "Q8_DIST_11",
+        "text": "The archived worksheet for Sable-3 sensor array lists 5.13.2 after the security regression build. Although it was checked during the first repeatability run, the record cannot establish the requested final figure because the build was rejected after a security review."
+      },
+      {
+        "id": "Q8_DIST_12",
+        "text": "A separate analysis of Sable-3 sensor array includes 5.12.3 for the prototype array in the test lab. It was generated during the supplier review and kept for traceability, but the candidate did not include the final radio driver."
+      },
+      {
+        "id": "Q8_DIST_13",
+        "text": "The the pre-release audit notes preserve 5.10.9 for Sable-3 sensor array under the rollback package. This observation helps explain the test sequence, although the image was never promoted from staging."
+      },
+      {
+        "id": "Q8_DIST_14",
+        "text": "An engineering memo associates 5.14.1 with Sable-3 sensor array while documenting the overnight stress-test image. The memo was not the controlling release record because the test package was not the release artifact."
+      },
+      {
+        "id": "Q8_DIST_15",
+        "text": "A commissioning entry for Sable-3 sensor array recorded 5.11.9 while technicians examined the alternate radio-driver branch. The note was retained to explain the development history; it was not promoted to the signed result because the build belonged to a previous cycle."
+      },
+      {
+        "id": "Q8_DIST_16",
+        "text": "Reviewers examining Sable-3 sensor array cited 5.12.5 from the the nonconformance investigation series. That reading belongs to the pre-release signed candidate, and the audit trail marks it as provisional because the image was used on spare nodes only."
+      },
+      {
+        "id": "Q8_DIST_17",
+        "text": "In the technical appendix, the team logged 5.13.4 for Sable-3 sensor array during the development team's local build. The entry describes a comparison condition rather than the approved measure; the package had a temporary configuration."
+      },
+      {
+        "id": "Q8_DIST_18",
+        "text": "The archived worksheet for Sable-3 sensor array lists 5.10.6 after the hardware-in-loop test package. Although it was checked during the equipment handover, the record cannot establish the requested final figure because the branch was internal-only."
+      },
+      {
+        "id": "Q8_DIST_19",
+        "text": "A separate analysis of Sable-3 sensor array includes 5.14.2 for the vendor compatibility trial. It was generated during the field rehearsal and kept for traceability, but the image did not pass the deployment checklist."
+      },
+      {
+        "id": "Q8_DIST_20",
+        "text": "The the calibration exercise notes preserve 5.11.4 for Sable-3 sensor array under the image used for thermal testing. This observation helps explain the test sequence, although the update rehearsal was not a production rollout."
+      },
+      {
+        "id": "Q8_DIST_21",
+        "text": "An engineering memo associates 5.12.2 with Sable-3 sensor array while documenting the update rehearsal on spare nodes. The memo was not the controlling release record because the record referred to a recovery partition."
+      },
+      {
+        "id": "Q8_DIST_22",
+        "text": "A commissioning entry for Sable-3 sensor array recorded 5.13.3 while technicians examined the previous deployment cycle. The note was retained to explain the development history; it was not promoted to the signed result because the build was still under review."
+      },
+      {
+        "id": "Q8_DIST_23",
+        "text": "Reviewers examining Sable-3 sensor array cited 5.10.7 from the the reference comparison series. That reading belongs to the network-debug build, and the audit trail marks it as provisional because the package was unsigned."
+      },
+      {
+        "id": "Q8_DIST_24",
+        "text": "In the technical appendix, the team logged 5.14.3 for Sable-3 sensor array during the canary group on the staging network. The entry describes a comparison condition rather than the approved measure; the canary trial was not the final deployment."
+      },
+      {
+        "id": "Q8_DIST_25",
+        "text": "The archived worksheet for Sable-3 sensor array lists 5.11.5 after the test image with temporary logging. Although it was checked during the validation workshop, the record cannot establish the requested final figure because the candidate was withdrawn."
+      },
+      {
+        "id": "Q8_DIST_26",
+        "text": "A separate analysis of Sable-3 sensor array includes 5.12.1 for the recovery partition image. It was generated during the routine service check and kept for traceability, but the version was retained only for comparison."
+      },
+      {
+        "id": "Q8_DIST_27",
+        "text": "The the archive reconstruction notes preserve 5.13.5 for Sable-3 sensor array under the feature-complete but unapproved branch. This observation helps explain the test sequence, although the build did not cover all approved sensor nodes."
+      },
+      {
+        "id": "Q8_DIST_28",
+        "text": "An engineering memo associates 5.10.5 with Sable-3 sensor array while documenting the bench-only sensor profile. The memo was not the controlling release record because the artifact was generated from a local branch."
+      },
+      {
+        "id": "Q8_DIST_29",
+        "text": "A commissioning entry for Sable-3 sensor array recorded 5.14.4 while technicians examined the next maintenance-window candidate. The note was retained to explain the development history; it was not promoted to the signed result because the package was not selected at the release freeze."
+      },
+      {
+        "id": "SABLE3_FINAL_DEPLOYMENT_MANIFEST",
+        "text": "The signed deployment manifest retains firmware build 5.12.8 for the final Sable-3 sensor-array rollout. Build 5.12.6 was the previous stable image, and 5.13.0 was used on an internal diagnostic branch, but neither was selected for deployment. The release manager countersigned 5.12.8 after compatibility checks across all approved sensor nodes."
+      }
+    ]
+  },
+  {
+    "question_id": "Q9",
+    "question": "What tensile strength did the independent materials report certify for batch Cobalt-17?",
+    "ground_truth": "412 MPa",
+    "acceptable_answers": [
+      "412 MPa",
+      "412 megapascals"
+    ],
+    "relevant_document_id": "COBALT17_INDEPENDENT_REPORT",
+    "relevant_evidence": "The independent materials report certifies a tensile strength of 412 MPa for batch Cobalt-17.",
+    "documents": [
+      {
+        "id": "Q9_DIST_01",
+        "text": "A commissioning entry for Cobalt-17 material batch recorded 405 MPa while technicians examined the internal laboratory's preliminary mean. The note was retained to explain the development history; it was not promoted to the signed result because it was an internal estimate, not independent certification."
+      },
+      {
+        "id": "Q9_DIST_02",
+        "text": "Reviewers examining Cobalt-17 material batch cited 408 MPa from the the preliminary verification series. That reading belongs to the strongest individual coupon, and the audit trail marks it as provisional because the figure was a single-specimen peak."
+      },
+      {
+        "id": "Q9_DIST_03",
+        "text": "In the technical appendix, the team logged 415 MPa for Cobalt-17 material batch during the unconditioned specimen group. The entry describes a comparison condition rather than the approved measure; the specimen set had not completed conditioning."
+      },
+      {
+        "id": "Q9_DIST_04",
+        "text": "The archived worksheet for Cobalt-17 material batch lists 418 MPa after the first production billet. Although it was checked during the maintenance inspection, the record cannot establish the requested final figure because the batch was not the released production lot."
+      },
+      {
+        "id": "Q9_DIST_05",
+        "text": "A separate analysis of Cobalt-17 material batch includes 399 MPa for the transverse test orientation. It was generated during the engineering comparison and kept for traceability, but the orientation differed from the specified test."
+      },
+      {
+        "id": "Q9_DIST_06",
+        "text": "The the commissioning sequence notes preserve 410 MPa for Cobalt-17 material batch under the supplier's certificate estimate. This observation helps explain the test sequence, although the supplier value was not independently verified."
+      },
+      {
+        "id": "Q9_DIST_07",
+        "text": "An engineering memo associates 421 MPa with Cobalt-17 material batch while documenting the short-gauge specimen. The memo was not the controlling release record because the coupon failed dimensional review."
+      },
+      {
+        "id": "Q9_DIST_08",
+        "text": "A commissioning entry for Cobalt-17 material batch recorded 402 MPa while technicians examined the heat-treatment trial. The note was retained to explain the development history; it was not promoted to the signed result because the heat-treatment cycle was not approved."
+      },
+      {
+        "id": "Q9_DIST_09",
+        "text": "Reviewers examining Cobalt-17 material batch cited 426 MPa from the the environmental qualification series. That reading belongs to the aged reference coupon, and the audit trail marks it as provisional because the sample was used as a reference only."
+      },
+      {
+        "id": "Q9_DIST_10",
+        "text": "In the technical appendix, the team logged 396 MPa for Cobalt-17 material batch during the initial instrument calibration run. The entry describes a comparison condition rather than the approved measure; the calibration correction was incomplete."
+      },
+      {
+        "id": "Q9_DIST_11",
+        "text": "The archived worksheet for Cobalt-17 material batch lists 407 MPa after the longitudinal orientation before conditioning. Although it was checked during the first repeatability run, the record cannot establish the requested final figure because the report excluded the defective specimen."
+      },
+      {
+        "id": "Q9_DIST_12",
+        "text": "A separate analysis of Cobalt-17 material batch includes 414 MPa for the pilot-lot comparison. It was generated during the supplier review and kept for traceability, but the sample came from a different batch."
+      },
+      {
+        "id": "Q9_DIST_13",
+        "text": "The the pre-release audit notes preserve 419 MPa for Cobalt-17 material batch under the sample with a visible edge defect. This observation helps explain the test sequence, although the value was not the batch-level certified result."
+      },
+      {
+        "id": "Q9_DIST_14",
+        "text": "An engineering memo associates 404 MPa with Cobalt-17 material batch while documenting the second furnace batch. The memo was not the controlling release record because the test temperature differed from the standard."
+      },
+      {
+        "id": "Q9_DIST_15",
+        "text": "A commissioning entry for Cobalt-17 material batch recorded 423 MPa while technicians examined the maximum single-specimen reading. The note was retained to explain the development history; it was not promoted to the signed result because the figure was predicted rather than measured."
+      },
+      {
+        "id": "Q9_DIST_16",
+        "text": "Reviewers examining Cobalt-17 material batch cited 400 MPa from the the nonconformance investigation series. That reading belongs to the coupon tested at elevated temperature, and the audit trail marks it as provisional because the retest was still under review."
+      },
+      {
+        "id": "Q9_DIST_17",
+        "text": "In the technical appendix, the team logged 416 MPa for Cobalt-17 material batch during the alternate rolling direction. The entry describes a comparison condition rather than the approved measure; the specimen had been reworked."
+      },
+      {
+        "id": "Q9_DIST_18",
+        "text": "The archived worksheet for Cobalt-17 material batch lists 428 MPa after the model prediction based on composition. Although it was checked during the equipment handover, the record cannot establish the requested final figure because the reading was not corrected for machine compliance."
+      },
+      {
+        "id": "Q9_DIST_19",
+        "text": "A separate analysis of Cobalt-17 material batch includes 406 MPa for the first destructive-test series. It was generated during the field rehearsal and kept for traceability, but the worksheet was superseded."
+      },
+      {
+        "id": "Q9_DIST_20",
+        "text": "The the calibration exercise notes preserve 413 MPa for Cobalt-17 material batch under the specimen after surface polishing. This observation helps explain the test sequence, although the sample did not meet the inclusion criteria."
+      },
+      {
+        "id": "Q9_DIST_21",
+        "text": "An engineering memo associates 424 MPa with Cobalt-17 material batch while documenting the reworked material sample. The memo was not the controlling release record because the entry described a maximum rather than the certified value."
+      },
+      {
+        "id": "Q9_DIST_22",
+        "text": "A commissioning entry for Cobalt-17 material batch recorded 397 MPa while technicians examined the stress-relieved trial lot. The note was retained to explain the development history; it was not promoted to the signed result because the trial used a nonstandard gauge length."
+      },
+      {
+        "id": "Q9_DIST_23",
+        "text": "Reviewers examining Cobalt-17 material batch cited 420 MPa from the the reference comparison series. That reading belongs to the internal retest before external review, and the audit trail marks it as provisional because the result was not signed by the external examiner."
+      },
+      {
+        "id": "Q9_DIST_24",
+        "text": "In the technical appendix, the team logged 409 MPa for Cobalt-17 material batch during the low-temperature conditioning series. The entry describes a comparison condition rather than the approved measure; the data belonged to a pilot lot."
+      },
+      {
+        "id": "Q9_DIST_25",
+        "text": "The archived worksheet for Cobalt-17 material batch lists 430 MPa after the engineering sample from an adjacent batch. Although it was checked during the validation workshop, the record cannot establish the requested final figure because the record was not part of the independent report."
+      },
+      {
+        "id": "Q9_DIST_26",
+        "text": "A separate analysis of Cobalt-17 material batch includes 403 MPa for the machine's uncorrected load conversion. It was generated during the routine service check and kept for traceability, but the specimen was tested in the wrong orientation."
+      },
+      {
+        "id": "Q9_DIST_27",
+        "text": "The the archive reconstruction notes preserve 417 MPa for Cobalt-17 material batch under the specimen set with one invalid result. This observation helps explain the test sequence, although the value was a rounded instrument display."
+      },
+      {
+        "id": "Q9_DIST_28",
+        "text": "An engineering memo associates 425 MPa with Cobalt-17 material batch while documenting the supplier's retained control sample. The memo was not the controlling release record because the result came from a different furnace batch."
+      },
+      {
+        "id": "Q9_DIST_29",
+        "text": "A commissioning entry for Cobalt-17 material batch recorded 401 MPa while technicians examined the preliminary acceptance worksheet. The note was retained to explain the development history; it was not promoted to the signed result because the material had not completed the specified conditioning."
+      },
+      {
+        "id": "COBALT17_INDEPENDENT_REPORT",
+        "text": "The independent materials report certifies a tensile strength of 412 MPa for batch Cobalt-17. The internal laboratory's preliminary mean was 408 MPa, while one specimen reached a higher individual peak; neither value replaced the independent result. After conditioning and review of the valid specimen set, the external examiner signed 412 MPa as the batch's certified tensile strength."
+      }
+    ]
+  },
+  {
+    "question_id": "Q10",
+    "question": "How many minutes of reserve operation did the final acceptance test confirm for the Helio-5 backup unit?",
+    "ground_truth": "138 minutes",
+    "acceptable_answers": [
+      "138 minutes",
+      "138 min"
+    ],
+    "relevant_document_id": "HELIO5_FINAL_ACCEPTANCE_TEST",
+    "relevant_evidence": "The final acceptance test confirmed 138 minutes of reserve operation for the Helio-5 backup unit under the specified critical-load profile.",
+    "documents": [
+      {
+        "id": "Q10_DIST_01",
+        "text": "A commissioning entry for Helio-5 backup unit recorded 126 minutes while technicians examined the first discharge rehearsal. The note was retained to explain the development history; it was not promoted to the signed result because the run ended before the required discharge sequence."
+      },
+      {
+        "id": "Q10_DIST_02",
+        "text": "Reviewers examining Helio-5 backup unit cited 132 minutes from the the preliminary verification series. That reading belongs to the heavy-load thermal test, and the audit trail marks it as provisional because the load profile differed from acceptance conditions."
+      },
+      {
+        "id": "Q10_DIST_03",
+        "text": "In the technical appendix, the team logged 141 minutes for Helio-5 backup unit during the planning model before installation. The entry describes a comparison condition rather than the approved measure; the figure was a planning estimate."
+      },
+      {
+        "id": "Q10_DIST_04",
+        "text": "The archived worksheet for Helio-5 backup unit lists 145 minutes after the auxiliary battery bank. Although it was checked during the maintenance inspection, the record cannot establish the requested final figure because the measurement covered the auxiliary bank only."
+      },
+      {
+        "id": "Q10_DIST_05",
+        "text": "A separate analysis of Helio-5 backup unit includes 150 minutes for the aged-cell endurance sample. It was generated during the engineering comparison and kept for traceability, but the sample was aged and not representative."
+      },
+      {
+        "id": "Q10_DIST_06",
+        "text": "The the commissioning sequence notes preserve 129 minutes for Helio-5 backup unit under the low-temperature run. This observation helps explain the test sequence, although the test temperature was outside the specified range."
+      },
+      {
+        "id": "Q10_DIST_07",
+        "text": "An engineering memo associates 136 minutes with Helio-5 backup unit while documenting the first unit from the pilot batch. The memo was not the controlling release record because the unit was a pilot sample."
+      },
+      {
+        "id": "Q10_DIST_08",
+        "text": "A commissioning entry for Helio-5 backup unit recorded 142 minutes while technicians examined the controller's remaining-time estimate. The note was retained to explain the development history; it was not promoted to the signed result because the display was an estimate, not measured runtime."
+      },
+      {
+        "id": "Q10_DIST_09",
+        "text": "Reviewers examining Helio-5 backup unit cited 147 minutes from the the environmental qualification series. That reading belongs to the test with noncritical loads enabled, and the audit trail marks it as provisional because the noncritical loads changed the profile."
+      },
+      {
+        "id": "Q10_DIST_10",
+        "text": "In the technical appendix, the team logged 123 minutes for Helio-5 backup unit during the minimum reserve threshold. The entry describes a comparison condition rather than the approved measure; the value was a minimum design requirement."
+      },
+      {
+        "id": "Q10_DIST_11",
+        "text": "The archived worksheet for Helio-5 backup unit lists 134 minutes after the second shutdown rehearsal. Although it was checked during the first repeatability run, the record cannot establish the requested final figure because the record was an unapproved rehearsal."
+      },
+      {
+        "id": "Q10_DIST_12",
+        "text": "A separate analysis of Helio-5 backup unit includes 139 minutes for the unit before battery balancing. It was generated during the supplier review and kept for traceability, but battery balancing had not completed."
+      },
+      {
+        "id": "Q10_DIST_13",
+        "text": "The the pre-release audit notes preserve 153 minutes for Helio-5 backup unit under the service-mode configuration. This observation helps explain the test sequence, although the service mode was not the released configuration."
+      },
+      {
+        "id": "Q10_DIST_14",
+        "text": "An engineering memo associates 128 minutes with Helio-5 backup unit while documenting the engineering team's projected runtime. The memo was not the controlling release record because the number was projected rather than tested."
+      },
+      {
+        "id": "Q10_DIST_15",
+        "text": "A commissioning entry for Helio-5 backup unit recorded 144 minutes while technicians examined the alternate inverter profile. The note was retained to explain the development history; it was not promoted to the signed result because the inverter profile was superseded."
+      },
+      {
+        "id": "Q10_DIST_16",
+        "text": "Reviewers examining Helio-5 backup unit cited 149 minutes from the the nonconformance investigation series. That reading belongs to the test conducted after partial recharge, and the audit trail marks it as provisional because the battery was not fully charged at test start."
+      },
+      {
+        "id": "Q10_DIST_17",
+        "text": "In the technical appendix, the team logged 131 minutes for Helio-5 backup unit during the battery at beginning-of-life conditions. The entry describes a comparison condition rather than the approved measure; the value described a different unit."
+      },
+      {
+        "id": "Q10_DIST_18",
+        "text": "The archived worksheet for Helio-5 backup unit lists 137 minutes after the cooling-fan fault simulation. Although it was checked during the equipment handover, the record cannot establish the requested final figure because the fault simulation was excluded from acceptance."
+      },
+      {
+        "id": "Q10_DIST_19",
+        "text": "A separate analysis of Helio-5 backup unit includes 155 minutes for the vendor's nominal specification. It was generated during the field rehearsal and kept for traceability, but the vendor figure was not independently confirmed."
+      },
+      {
+        "id": "Q10_DIST_20",
+        "text": "The the calibration exercise notes preserve 125 minutes for Helio-5 backup unit under the test with the communications rack isolated. This observation helps explain the test sequence, although the trial did not include the required critical loads."
+      },
+      {
+        "id": "Q10_DIST_21",
+        "text": "An engineering memo associates 140 minutes with Helio-5 backup unit while documenting the earlier backup-unit revision. The memo was not the controlling release record because the record belonged to a prior revision."
+      },
+      {
+        "id": "Q10_DIST_22",
+        "text": "A commissioning entry for Helio-5 backup unit recorded 146 minutes while technicians examined the run before load stabilization. The note was retained to explain the development history; it was not promoted to the signed result because the load had not stabilized."
+      },
+      {
+        "id": "Q10_DIST_23",
+        "text": "Reviewers examining Helio-5 backup unit cited 133 minutes from the the reference comparison series. That reading belongs to the auxiliary output-only test, and the audit trail marks it as provisional because the test covered only one output branch."
+      },
+      {
+        "id": "Q10_DIST_24",
+        "text": "In the technical appendix, the team logged 152 minutes for Helio-5 backup unit during the lab's extended endurance trial. The entry describes a comparison condition rather than the approved measure; the run was extended beyond the acceptance procedure."
+      },
+      {
+        "id": "Q10_DIST_25",
+        "text": "The archived worksheet for Helio-5 backup unit lists 127 minutes after the unit after a maintenance cycle. Although it was checked during the validation workshop, the record cannot establish the requested final figure because the unit had just completed maintenance."
+      },
+      {
+        "id": "Q10_DIST_26",
+        "text": "A separate analysis of Helio-5 backup unit includes 143 minutes for the maximum observed runtime at reduced load. It was generated during the routine service check and kept for traceability, but the result used a reduced load."
+      },
+      {
+        "id": "Q10_DIST_27",
+        "text": "The the archive reconstruction notes preserve 148 minutes for Helio-5 backup unit under the first acceptance rehearsal. This observation helps explain the test sequence, although the rehearsal data were not signed."
+      },
+      {
+        "id": "Q10_DIST_28",
+        "text": "An engineering memo associates 130 minutes with Helio-5 backup unit while documenting the battery with a temporary firmware setting. The memo was not the controlling release record because the firmware setting was temporary."
+      },
+      {
+        "id": "Q10_DIST_29",
+        "text": "A commissioning entry for Helio-5 backup unit recorded 157 minutes while technicians examined the noncritical-load demonstration. The note was retained to explain the development history; it was not promoted to the signed result because the demonstration was not the final acceptance test."
+      },
+      {
+        "id": "HELIO5_FINAL_ACCEPTANCE_TEST",
+        "text": "The final acceptance test confirmed 138 minutes of reserve operation for the Helio-5 backup unit under the specified critical-load profile. The planning model had estimated 150 minutes, while a separate thermal test ended at 132 minutes under a heavier load. The signed acceptance result is 138 minutes after the required discharge sequence and controlled shutdown criteria were applied."
+      }
+    ]
+  }
+]

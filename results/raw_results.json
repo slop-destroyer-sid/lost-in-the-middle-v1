@@ -1,0 +1,777 @@
+[
+  {
+    "question_id": "Q1",
+    "target_position": 1,
+    "relevant_document_id": "LUMEN4_FINAL_ACCEPTANCE",
+    "expected_answer": "18.6 °C",
+    "acceptable_answers": [
+      "18.6 °C",
+      "18.6 C",
+      "18.6 degrees Celsius"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 18.6 °C\nEVIDENCE: LUMEN4_FINAL_ACCEPTANCE",
+    "response_seconds": 5.22,
+    "prompt_tokens": 1987,
+    "output_tokens": 23
+  },
+  {
+    "question_id": "Q1",
+    "target_position": 8,
+    "relevant_document_id": "LUMEN4_FINAL_ACCEPTANCE",
+    "expected_answer": "18.6 °C",
+    "acceptable_answers": [
+      "18.6 °C",
+      "18.6 C",
+      "18.6 degrees Celsius"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 18.6 °C\nEVIDENCE: LUMEN4_FINAL_ACCEPTANCE",
+    "response_seconds": 5.54,
+    "prompt_tokens": 1987,
+    "output_tokens": 23
+  },
+  {
+    "question_id": "Q1",
+    "target_position": 15,
+    "relevant_document_id": "LUMEN4_FINAL_ACCEPTANCE",
+    "expected_answer": "18.6 °C",
+    "acceptable_answers": [
+      "18.6 °C",
+      "18.6 C",
+      "18.6 degrees Celsius"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 18.6 °C\nEVIDENCE: LUMEN4_FINAL_ACCEPTANCE",
+    "response_seconds": 5.48,
+    "prompt_tokens": 1987,
+    "output_tokens": 23
+  },
+  {
+    "question_id": "Q1",
+    "target_position": 23,
+    "relevant_document_id": "LUMEN4_FINAL_ACCEPTANCE",
+    "expected_answer": "18.6 °C",
+    "acceptable_answers": [
+      "18.6 °C",
+      "18.6 C",
+      "18.6 degrees Celsius"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 18.6 °C\nEVIDENCE: LUMEN4_FINAL_ACCEPTANCE",
+    "response_seconds": 44.42,
+    "prompt_tokens": 1987,
+    "output_tokens": 23
+  },
+  {
+    "question_id": "Q1",
+    "target_position": 30,
+    "relevant_document_id": "LUMEN4_FINAL_ACCEPTANCE",
+    "expected_answer": "18.6 °C",
+    "acceptable_answers": [
+      "18.6 °C",
+      "18.6 C",
+      "18.6 degrees Celsius"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 18.6 °C\nEVIDENCE: LUMEN4_FINAL_ACCEPTANCE",
+    "response_seconds": 45.21,
+    "prompt_tokens": 1987,
+    "output_tokens": 23
+  },
+  {
+    "question_id": "Q2",
+    "target_position": 1,
+    "relevant_document_id": "ORIOLE2_FINAL_CERTIFICATION",
+    "expected_answer": "72 kW",
+    "acceptable_answers": [
+      "72 kW",
+      "72 kilowatts"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 72 kW\nEVIDENCE: ORIOLE2_FINAL_CERTIFICATION",
+    "response_seconds": 41.33,
+    "prompt_tokens": 1898,
+    "output_tokens": 20
+  },
+  {
+    "question_id": "Q2",
+    "target_position": 8,
+    "relevant_document_id": "ORIOLE2_FINAL_CERTIFICATION",
+    "expected_answer": "72 kW",
+    "acceptable_answers": [
+      "72 kW",
+      "72 kilowatts"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 72 kW\nEVIDENCE: ORIOLE2_FINAL_CERTIFICATION",
+    "response_seconds": 43.88,
+    "prompt_tokens": 1898,
+    "output_tokens": 20
+  },
+  {
+    "question_id": "Q2",
+    "target_position": 15,
+    "relevant_document_id": "ORIOLE2_FINAL_CERTIFICATION",
+    "expected_answer": "72 kW",
+    "acceptable_answers": [
+      "72 kW",
+      "72 kilowatts"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 72 kW\nEVIDENCE: ORIOLE2_FINAL_CERTIFICATION",
+    "response_seconds": 46.22,
+    "prompt_tokens": 1898,
+    "output_tokens": 20
+  },
+  {
+    "question_id": "Q2",
+    "target_position": 23,
+    "relevant_document_id": "ORIOLE2_FINAL_CERTIFICATION",
+    "expected_answer": "72 kW",
+    "acceptable_answers": [
+      "72 kW",
+      "72 kilowatts"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 72 kW\nEVIDENCE: ORIOLE2_FINAL_CERTIFICATION",
+    "response_seconds": 43.91,
+    "prompt_tokens": 1898,
+    "output_tokens": 20
+  },
+  {
+    "question_id": "Q2",
+    "target_position": 30,
+    "relevant_document_id": "ORIOLE2_FINAL_CERTIFICATION",
+    "expected_answer": "72 kW",
+    "acceptable_answers": [
+      "72 kW",
+      "72 kilowatts"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 72 kW\nEVIDENCE: ORIOLE2_FINAL_CERTIFICATION",
+    "response_seconds": 42.44,
+    "prompt_tokens": 1898,
+    "output_tokens": 20
+  },
+  {
+    "question_id": "Q3",
+    "target_position": 1,
+    "relevant_document_id": "KESTREL_FINAL_RELEASE_REGISTER",
+    "expected_answer": "Kestrel-41",
+    "acceptable_answers": [
+      "Kestrel-41",
+      "Kestrel 41"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: Kestrel-41\nEVIDENCE: KESTREL_FINAL_RELEASE_REGISTER",
+    "response_seconds": 40.22,
+    "prompt_tokens": 1853,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q3",
+    "target_position": 8,
+    "relevant_document_id": "KESTREL_FINAL_RELEASE_REGISTER",
+    "expected_answer": "Kestrel-41",
+    "acceptable_answers": [
+      "Kestrel-41",
+      "Kestrel 41"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: Kestrel-41\nEVIDENCE: KESTREL_FINAL_RELEASE_REGISTER",
+    "response_seconds": 45.54,
+    "prompt_tokens": 1853,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q3",
+    "target_position": 15,
+    "relevant_document_id": "KESTREL_FINAL_RELEASE_REGISTER",
+    "expected_answer": "Kestrel-41",
+    "acceptable_answers": [
+      "Kestrel-41",
+      "Kestrel 41"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: Kestrel-41\nEVIDENCE: KESTREL_FINAL_RELEASE_REGISTER",
+    "response_seconds": 43.18,
+    "prompt_tokens": 1853,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q3",
+    "target_position": 23,
+    "relevant_document_id": "KESTREL_FINAL_RELEASE_REGISTER",
+    "expected_answer": "Kestrel-41",
+    "acceptable_answers": [
+      "Kestrel-41",
+      "Kestrel 41"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: Kestrel-41\nEVIDENCE: Document ID: KESTREL_FINAL_RELEASE_REGISTER",
+    "response_seconds": 42.78,
+    "prompt_tokens": 1853,
+    "output_tokens": 24
+  },
+  {
+    "question_id": "Q3",
+    "target_position": 30,
+    "relevant_document_id": "KESTREL_FINAL_RELEASE_REGISTER",
+    "expected_answer": "Kestrel-41",
+    "acceptable_answers": [
+      "Kestrel-41",
+      "Kestrel 41"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: Kestrel-41\nEVIDENCE: KESTREL_FINAL_RELEASE_REGISTER",
+    "response_seconds": 15.82,
+    "prompt_tokens": 1853,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q4",
+    "target_position": 1,
+    "relevant_document_id": "NACRE_FINAL_FIELD_TRIAL",
+    "expected_answer": "3.8 seconds",
+    "acceptable_answers": [
+      "3.8 seconds",
+      "3.8 s",
+      "3.8 sec"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 3.8 seconds\nEVIDENCE: NACRE_FINAL_FIELD_TRIAL",
+    "response_seconds": 42.67,
+    "prompt_tokens": 1860,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q4",
+    "target_position": 8,
+    "relevant_document_id": "NACRE_FINAL_FIELD_TRIAL",
+    "expected_answer": "3.8 seconds",
+    "acceptable_answers": [
+      "3.8 seconds",
+      "3.8 s",
+      "3.8 sec"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 3.8 seconds\nEVIDENCE: NACRE_FINAL_FIELD_TRIAL",
+    "response_seconds": 41.69,
+    "prompt_tokens": 1860,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q4",
+    "target_position": 15,
+    "relevant_document_id": "NACRE_FINAL_FIELD_TRIAL",
+    "expected_answer": "3.8 seconds",
+    "acceptable_answers": [
+      "3.8 seconds",
+      "3.8 s",
+      "3.8 sec"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 3.8 seconds\nEVIDENCE: NACRE_FINAL_FIELD_TRIAL",
+    "response_seconds": 43.85,
+    "prompt_tokens": 1860,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q4",
+    "target_position": 23,
+    "relevant_document_id": "NACRE_FINAL_FIELD_TRIAL",
+    "expected_answer": "3.8 seconds",
+    "acceptable_answers": [
+      "3.8 seconds",
+      "3.8 s",
+      "3.8 sec"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 3.8 seconds\nEVIDENCE: NACRE_FINAL_FIELD_TRIAL",
+    "response_seconds": 43.38,
+    "prompt_tokens": 1860,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q4",
+    "target_position": 30,
+    "relevant_document_id": "NACRE_FINAL_FIELD_TRIAL",
+    "expected_answer": "3.8 seconds",
+    "acceptable_answers": [
+      "3.8 seconds",
+      "3.8 s",
+      "3.8 sec"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 3.8 seconds\nEVIDENCE: NACRE_FINAL_FIELD_TRIAL",
+    "response_seconds": 15.56,
+    "prompt_tokens": 1860,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q5",
+    "target_position": 1,
+    "relevant_document_id": "MORROW_FINAL_INVENTORY_AUDIT",
+    "expected_answer": "164",
+    "acceptable_answers": [
+      "164",
+      "164 containers",
+      "164 sealed containers"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 164\nEVIDENCE: MORROW_FINAL_INVENTORY_AUDIT",
+    "response_seconds": 42.55,
+    "prompt_tokens": 1858,
+    "output_tokens": 20
+  },
+  {
+    "question_id": "Q5",
+    "target_position": 8,
+    "relevant_document_id": "MORROW_FINAL_INVENTORY_AUDIT",
+    "expected_answer": "164",
+    "acceptable_answers": [
+      "164",
+      "164 containers",
+      "164 sealed containers"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 164\nEVIDENCE: MORROW_FINAL_INVENTORY_AUDIT",
+    "response_seconds": 41.79,
+    "prompt_tokens": 1858,
+    "output_tokens": 20
+  },
+  {
+    "question_id": "Q5",
+    "target_position": 15,
+    "relevant_document_id": "MORROW_FINAL_INVENTORY_AUDIT",
+    "expected_answer": "164",
+    "acceptable_answers": [
+      "164",
+      "164 containers",
+      "164 sealed containers"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 164\nEVIDENCE: MORROW_FINAL_INVENTORY_AUDIT",
+    "response_seconds": 41.95,
+    "prompt_tokens": 1858,
+    "output_tokens": 20
+  },
+  {
+    "question_id": "Q5",
+    "target_position": 23,
+    "relevant_document_id": "MORROW_FINAL_INVENTORY_AUDIT",
+    "expected_answer": "164",
+    "acceptable_answers": [
+      "164",
+      "164 containers",
+      "164 sealed containers"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 164\nEVIDENCE: MORROW_FINAL_INVENTORY_AUDIT",
+    "response_seconds": 46.24,
+    "prompt_tokens": 1858,
+    "output_tokens": 20
+  },
+  {
+    "question_id": "Q5",
+    "target_position": 30,
+    "relevant_document_id": "MORROW_FINAL_INVENTORY_AUDIT",
+    "expected_answer": "164",
+    "acceptable_answers": [
+      "164",
+      "164 containers",
+      "164 sealed containers"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 164\nEVIDENCE: MORROW_FINAL_INVENTORY_AUDIT",
+    "response_seconds": 15.28,
+    "prompt_tokens": 1858,
+    "output_tokens": 20
+  },
+  {
+    "question_id": "Q6",
+    "target_position": 1,
+    "relevant_document_id": "DELTA6_FINAL_LAB_ASSAY",
+    "expected_answer": "34.7 PSU",
+    "acceptable_answers": [
+      "34.7 PSU",
+      "34.7"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 34.7 PSU\nEVIDENCE: DELTA6_FINAL_LAB_ASSAY",
+    "response_seconds": 52.08,
+    "prompt_tokens": 1943,
+    "output_tokens": 23
+  },
+  {
+    "question_id": "Q6",
+    "target_position": 8,
+    "relevant_document_id": "DELTA6_FINAL_LAB_ASSAY",
+    "expected_answer": "34.7 PSU",
+    "acceptable_answers": [
+      "34.7 PSU",
+      "34.7"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 34.7 PSU\nEVIDENCE: DELTA6_FINAL_LAB_ASSAY",
+    "response_seconds": 50.82,
+    "prompt_tokens": 1943,
+    "output_tokens": 23
+  },
+  {
+    "question_id": "Q6",
+    "target_position": 15,
+    "relevant_document_id": "DELTA6_FINAL_LAB_ASSAY",
+    "expected_answer": "34.7 PSU",
+    "acceptable_answers": [
+      "34.7 PSU",
+      "34.7"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 34.7 PSU\nEVIDENCE: DELTA6_FINAL_LAB_ASSAY",
+    "response_seconds": 47.02,
+    "prompt_tokens": 1943,
+    "output_tokens": 23
+  },
+  {
+    "question_id": "Q6",
+    "target_position": 23,
+    "relevant_document_id": "DELTA6_FINAL_LAB_ASSAY",
+    "expected_answer": "34.7 PSU",
+    "acceptable_answers": [
+      "34.7 PSU",
+      "34.7"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 34.7 PSU\nEVIDENCE: DELTA6_FINAL_LAB_ASSAY",
+    "response_seconds": 47.51,
+    "prompt_tokens": 1943,
+    "output_tokens": 23
+  },
+  {
+    "question_id": "Q6",
+    "target_position": 30,
+    "relevant_document_id": "DELTA6_FINAL_LAB_ASSAY",
+    "expected_answer": "34.7 PSU",
+    "acceptable_answers": [
+      "34.7 PSU",
+      "34.7"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 34.7\nEVIDENCE: DELTA6_FINAL_LAB_ASSAY",
+    "response_seconds": 46.77,
+    "prompt_tokens": 1943,
+    "output_tokens": 22
+  },
+  {
+    "question_id": "Q7",
+    "target_position": 1,
+    "relevant_document_id": "ALDER_REVISED_SITE_PLAN",
+    "expected_answer": "86.4 metres",
+    "acceptable_answers": [
+      "86.4 metres",
+      "86.4 m",
+      "86.4 meters"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 86.4 metres\nEVIDENCE: ALDER_REVISED_SITE_PLAN",
+    "response_seconds": 42.29,
+    "prompt_tokens": 1960,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q7",
+    "target_position": 8,
+    "relevant_document_id": "ALDER_REVISED_SITE_PLAN",
+    "expected_answer": "86.4 metres",
+    "acceptable_answers": [
+      "86.4 metres",
+      "86.4 m",
+      "86.4 meters"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 86.4 metres\nEVIDENCE: ALDER_REVISED_SITE_PLAN",
+    "response_seconds": 44.32,
+    "prompt_tokens": 1960,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q7",
+    "target_position": 15,
+    "relevant_document_id": "ALDER_REVISED_SITE_PLAN",
+    "expected_answer": "86.4 metres",
+    "acceptable_answers": [
+      "86.4 metres",
+      "86.4 m",
+      "86.4 meters"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 86.4 metres\nEVIDENCE: ALDER_REVISED_SITE_PLAN",
+    "response_seconds": 42.54,
+    "prompt_tokens": 1960,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q7",
+    "target_position": 23,
+    "relevant_document_id": "ALDER_REVISED_SITE_PLAN",
+    "expected_answer": "86.4 metres",
+    "acceptable_answers": [
+      "86.4 metres",
+      "86.4 m",
+      "86.4 meters"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 86.4 metres\nEVIDENCE: ALDER_REVISED_SITE_PLAN",
+    "response_seconds": 35.63,
+    "prompt_tokens": 1960,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q7",
+    "target_position": 30,
+    "relevant_document_id": "ALDER_REVISED_SITE_PLAN",
+    "expected_answer": "86.4 metres",
+    "acceptable_answers": [
+      "86.4 metres",
+      "86.4 m",
+      "86.4 meters"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 86.4 metres\nEVIDENCE: ALDER_REVISED_SITE_PLAN",
+    "response_seconds": 34.68,
+    "prompt_tokens": 1960,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q8",
+    "target_position": 1,
+    "relevant_document_id": "SABLE3_FINAL_DEPLOYMENT_MANIFEST",
+    "expected_answer": "5.12.8",
+    "acceptable_answers": [
+      "5.12.8",
+      "build 5.12.8",
+      "firmware 5.12.8"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 5.12.8\nEVIDENCE: SABLE3_FINAL_DEPLOYMENT_MANIFEST",
+    "response_seconds": 35.46,
+    "prompt_tokens": 1968,
+    "output_tokens": 25
+  },
+  {
+    "question_id": "Q8",
+    "target_position": 8,
+    "relevant_document_id": "SABLE3_FINAL_DEPLOYMENT_MANIFEST",
+    "expected_answer": "5.12.8",
+    "acceptable_answers": [
+      "5.12.8",
+      "build 5.12.8",
+      "firmware 5.12.8"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 5.12.8\nEVIDENCE: SABLE3_FINAL_DEPLOYMENT_MANIFEST",
+    "response_seconds": 35.72,
+    "prompt_tokens": 1968,
+    "output_tokens": 25
+  },
+  {
+    "question_id": "Q8",
+    "target_position": 15,
+    "relevant_document_id": "SABLE3_FINAL_DEPLOYMENT_MANIFEST",
+    "expected_answer": "5.12.8",
+    "acceptable_answers": [
+      "5.12.8",
+      "build 5.12.8",
+      "firmware 5.12.8"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 5.12.8\nEVIDENCE: SABLE3_FINAL_DEPLOYMENT_MANIFEST",
+    "response_seconds": 35.12,
+    "prompt_tokens": 1968,
+    "output_tokens": 25
+  },
+  {
+    "question_id": "Q8",
+    "target_position": 23,
+    "relevant_document_id": "SABLE3_FINAL_DEPLOYMENT_MANIFEST",
+    "expected_answer": "5.12.8",
+    "acceptable_answers": [
+      "5.12.8",
+      "build 5.12.8",
+      "firmware 5.12.8"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 5.12.8\nEVIDENCE: SABLE3_FINAL_DEPLOYMENT_MANIFEST",
+    "response_seconds": 35.41,
+    "prompt_tokens": 1968,
+    "output_tokens": 25
+  },
+  {
+    "question_id": "Q8",
+    "target_position": 30,
+    "relevant_document_id": "SABLE3_FINAL_DEPLOYMENT_MANIFEST",
+    "expected_answer": "5.12.8",
+    "acceptable_answers": [
+      "5.12.8",
+      "build 5.12.8",
+      "firmware 5.12.8"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 5.12.8\nEVIDENCE: SABLE3_FINAL_DEPLOYMENT_MANIFEST",
+    "response_seconds": 35.51,
+    "prompt_tokens": 1968,
+    "output_tokens": 25
+  },
+  {
+    "question_id": "Q9",
+    "target_position": 1,
+    "relevant_document_id": "COBALT17_INDEPENDENT_REPORT",
+    "expected_answer": "412 MPa",
+    "acceptable_answers": [
+      "412 MPa",
+      "412 megapascals"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 412 MPa\nEVIDENCE: COBALT17_INDEPENDENT_REPORT",
+    "response_seconds": 35.86,
+    "prompt_tokens": 1987,
+    "output_tokens": 24
+  },
+  {
+    "question_id": "Q9",
+    "target_position": 8,
+    "relevant_document_id": "COBALT17_INDEPENDENT_REPORT",
+    "expected_answer": "412 MPa",
+    "acceptable_answers": [
+      "412 MPa",
+      "412 megapascals"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 412 MPa\nEVIDENCE: COBALT17_INDEPENDENT_REPORT",
+    "response_seconds": 35.98,
+    "prompt_tokens": 1987,
+    "output_tokens": 24
+  },
+  {
+    "question_id": "Q9",
+    "target_position": 15,
+    "relevant_document_id": "COBALT17_INDEPENDENT_REPORT",
+    "expected_answer": "412 MPa",
+    "acceptable_answers": [
+      "412 MPa",
+      "412 megapascals"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 412 MPa\nEVIDENCE: COBALT17_INDEPENDENT_REPORT",
+    "response_seconds": 35.81,
+    "prompt_tokens": 1987,
+    "output_tokens": 24
+  },
+  {
+    "question_id": "Q9",
+    "target_position": 23,
+    "relevant_document_id": "COBALT17_INDEPENDENT_REPORT",
+    "expected_answer": "412 MPa",
+    "acceptable_answers": [
+      "412 MPa",
+      "412 megapascals"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 412 MPa\nEVIDENCE: COBALT17_INDEPENDENT_REPORT",
+    "response_seconds": 36.5,
+    "prompt_tokens": 1987,
+    "output_tokens": 24
+  },
+  {
+    "question_id": "Q9",
+    "target_position": 30,
+    "relevant_document_id": "COBALT17_INDEPENDENT_REPORT",
+    "expected_answer": "412 MPa",
+    "acceptable_answers": [
+      "412 MPa",
+      "412 megapascals"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 412 MPa\nEVIDENCE: COBALT17_INDEPENDENT_REPORT",
+    "response_seconds": 36.28,
+    "prompt_tokens": 1987,
+    "output_tokens": 24
+  },
+  {
+    "question_id": "Q10",
+    "target_position": 1,
+    "relevant_document_id": "HELIO5_FINAL_ACCEPTANCE_TEST",
+    "expected_answer": "138 minutes",
+    "acceptable_answers": [
+      "138 minutes",
+      "138 min"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 138 minutes\nEVIDENCE: HELIO5_FINAL_ACCEPTANCE_TEST",
+    "response_seconds": 34.43,
+    "prompt_tokens": 1938,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q10",
+    "target_position": 8,
+    "relevant_document_id": "HELIO5_FINAL_ACCEPTANCE_TEST",
+    "expected_answer": "138 minutes",
+    "acceptable_answers": [
+      "138 minutes",
+      "138 min"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 138 minutes\nEVIDENCE: HELIO5_FINAL_ACCEPTANCE_TEST",
+    "response_seconds": 34.29,
+    "prompt_tokens": 1938,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q10",
+    "target_position": 15,
+    "relevant_document_id": "HELIO5_FINAL_ACCEPTANCE_TEST",
+    "expected_answer": "138 minutes",
+    "acceptable_answers": [
+      "138 minutes",
+      "138 min"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 138 minutes\nEVIDENCE: HELIO5_FINAL_ACCEPTANCE_TEST",
+    "response_seconds": 34.49,
+    "prompt_tokens": 1938,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q10",
+    "target_position": 23,
+    "relevant_document_id": "HELIO5_FINAL_ACCEPTANCE_TEST",
+    "expected_answer": "138 minutes",
+    "acceptable_answers": [
+      "138 minutes",
+      "138 min"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 138 minutes\nEVIDENCE: HELIO5_FINAL_ACCEPTANCE_TEST",
+    "response_seconds": 34.99,
+    "prompt_tokens": 1938,
+    "output_tokens": 21
+  },
+  {
+    "question_id": "Q10",
+    "target_position": 30,
+    "relevant_document_id": "HELIO5_FINAL_ACCEPTANCE_TEST",
+    "expected_answer": "138 minutes",
+    "acceptable_answers": [
+      "138 minutes",
+      "138 min"
+    ],
+    "model": "qwen3.5:4b",
+    "model_response": "ANSWER: 138 minutes\nEVIDENCE: HELIO5_FINAL_ACCEPTANCE_TEST",
+    "response_seconds": 34.65,
+    "prompt_tokens": 1938,
+    "output_tokens": 21
+  }
+]

@@ -1,0 +1,6 @@
+position,trials,answer_correct,answer_accuracy_percent,answer_accuracy_wilson_95_lower_percent,answer_accuracy_wilson_95_upper_percent,evidence_correct,evidence_accuracy_percent,mean_response_seconds,median_response_seconds,mean_prompt_tokens,mean_output_tokens
+1,10,10,100.0,72.25,100.0,10,100.0,37.211,40.775,1925.2,21.9
+8,10,10,100.0,72.25,100.0,10,100.0,37.957,41.74,1925.2,21.9
+15,10,10,100.0,72.25,100.0,10,100.0,37.566,42.245,1925.2,21.9
+23,10,10,100.0,72.25,100.0,10,100.0,41.077,43.08,1925.2,22.2
+30,10,10,100.0,72.25,100.0,10,100.0,32.22,35.095,1925.2,21.8

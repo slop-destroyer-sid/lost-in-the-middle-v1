@@ -1,0 +1,49 @@
+{
+  "status": "reconstructed baseline metadata; not a machine-captured run manifest",
+  "run_timestamp_utc": null,
+  "timestamp_note": "The original raw result file did not record a run timestamp.",
+  "model_tag": "qwen3.5:4b",
+  "model_digest": null,
+  "model_digest_note": "The original raw result file recorded only the model tag, not an immutable model digest.",
+  "inference_interface": "Ollama local HTTP chat API (/api/chat)",
+  "configuration_inferred_from_archived_runner": {
+    "context_size_tokens": 4096,
+    "temperature": 0,
+    "max_output_tokens": 256,
+    "stream": false,
+    "think": false,
+    "prompt_profile": "baseline"
+  },
+  "observed_from_raw_results": {
+    "trials": 50,
+    "question_count": 10,
+    "positions": [
+      1,
+      8,
+      15,
+      23,
+      30
+    ],
+    "prompt_tokens_min": 1853,
+    "prompt_tokens_max": 1987,
+    "prompt_tokens_mean": 1925.2,
+    "response_seconds_min": 5.22,
+    "response_seconds_max": 52.08,
+    "response_seconds_mean": 37.206
+  },
+  "operator_environment_notes_from_project_conversation": {
+    "operating_system": "Windows 11",
+    "python_version": "3.14.6",
+    "ollama_version": "0.40.19",
+    "memory_gb": 16,
+    "graphics": "Intel Iris Xe",
+    "inference_mode": "CPU",
+    "note": "These notes were supplied during the project conversation; they were not stored in the original raw-results file. Verify them before any formal submission."
+  },
+  "integrity": {
+    "dataset_file": "data/questions.json",
+    "dataset_sha256": "5dd2c20e465a4a368073cc13405b881e86863eb6b771c466b85040a566cd9307",
+    "raw_results_file": "results/raw_results.json",
+    "raw_results_sha256": "7a25606e92580015281ac07ca7170b65184028e4336e2d6495621face032bf97"
+  }
+}
